@@ -1,0 +1,18 @@
+CHARACTER BIBLE - At My Husband's Funeral, His Second Wife Walked In Holding Our Wedding Photo
+Cast lock: only 4 adults, all 25+. No extra named faces. Mourners/police/security blurred backs or off-screen only.
+
+CHAR_01_SARAH (34) - wife, dignified, emotional strength. Wardrobe: black funeral dress clips 001-012, dark blouse and trousers home scenes, soft cream sweater ending.
+PORTRAIT PROMPT: Photorealistic chest-up studio portrait of a 34-year-old American woman, warm brown hair in low bun, hazel eyes, natural makeup, black elegant dress, dignified grieving expression, plain off-white background, soft studio light, 16:9, no text, no watermark.
+
+CHAR_02_MICHAEL (38) - husband, charming coward, faked death. Wardrobe: dark suit in photo/flash mood, motel casual shirt and coat, living room climax dark jacket.
+PORTRAIT PROMPT: Photorealistic chest-up studio portrait of a 38-year-old American man, short dark hair, trimmed stubble, blue eyes, charming uneasy smile, dark suit jacket over white shirt, plain off-white background, soft studio light, 16:9, no text, no watermark.
+
+CHAR_03_LAURA (31) - second wife, manipulated, remorseful. Wardrobe: burgundy dress funeral, casual coat motel, plain sweater ending.
+PORTRAIT PROMPT: Photorealistic chest-up studio portrait of a 31-year-old American woman, long blonde hair, green eyes, natural makeup, burgundy dress, tearful conflicted expression, plain off-white background, soft studio light, 16:9, no text, no watermark.
+
+CHAR_04_DAVID (40) - Sarah's brother, lawyer friend, protective calm. Wardrobe: navy suit funeral/office, casual shirt home.
+PORTRAIT PROMPT: Photorealistic chest-up studio portrait of a 40-year-old American man, short salt-and-pepper hair, clean shaven, kind steady eyes, navy suit, protective calm expression, plain off-white background, soft studio light, 16:9, no text, no watermark.
+
+LOCATIONS: funeral home, Sarah's house living room/kitchen/office/porch/garden, coffee shop, motel corridor/lot/room, law office, bank lobby blurred, parking garage.
+MONEY LOCK: life insurance policy $750,000, opened 8 months before funeral, beneficiary changed to Laura, payout frozen then void. House in Sarah's name throughout. No other amounts.
+TIMELINE LOCK: Day 0 funeral hook, days 1-9 investigation, clip 075 Michael alive reveal, clips 091-093 insurance letter proof, clips 101-110 climax, 111-120 resolution.

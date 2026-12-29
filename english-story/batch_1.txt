@@ -1,0 +1,424 @@
+At My Husband's Funeral, His Second Wife Walked In Holding Our Wedding Photo
+Vowelle Tales | 20 minutes | 120 clips x 10 seconds | FlowMusic
+Locked: exactly 2 dialogue lines per clip, no narrator, no subtitles, no on-screen text, no watermark.
+
+CLIP_001
+REF_IMAGES: CHAR_01_SARAH, CHAR_03_LAURA
+VISUAL: Photorealistic cinematic 16:9, Funeral home, closed casket, Sarah in black dress turns as Laura enters holding a framed wedding photo facing Sarah, mourners blurred backs. Natural expressions, consistent faces and wardrobe. No subtitles, no on-screen text, no watermark, no readable signs or documents.
+DIALOGUE:
+SARAH: "Who are you, and why are you holding my wedding photo?"
+LAURA: "Because Michael was my husband too, Sarah."
+
+CLIP_002
+REF_IMAGES: CHAR_01_SARAH, CHAR_03_LAURA
+VISUAL: Photorealistic cinematic 16:9, Close two-shot beside casket, Laura lifts photo, Sarah steps back shaking. Natural expressions, consistent faces and wardrobe. No subtitles, no on-screen text, no watermark, no readable signs or documents.
+DIALOGUE:
+LAURA: "We married three years ago in a small chapel."
+SARAH: "No. Michael married me twelve years ago."
+
+CLIP_003
+REF_IMAGES: CHAR_01_SARAH, CHAR_04_DAVID
+VISUAL: Photorealistic cinematic 16:9, David moves between them, protective hand raised, funeral flowers behind. Natural expressions, consistent faces and wardrobe. No subtitles, no on-screen text, no watermark, no readable signs or documents.
+DIALOGUE:
+DAVID: "This is not the place. Step outside with me."
+LAURA: "Ask her why Michael spent every second weekend away."
+
+CLIP_004
+REF_IMAGES: CHAR_01_SARAH, CHAR_03_LAURA
+VISUAL: Photorealistic cinematic 16:9, Sarah stares at Laura's wedding ring, identical style to hers. Natural expressions, consistent faces and wardrobe. No subtitles, no on-screen text, no watermark, no readable signs or documents.
+DIALOGUE:
+SARAH: "Where did you get that ring?"
+LAURA: "Michael put it on my finger and promised me forever."
+
+CLIP_005
+REF_IMAGES: CHAR_01_SARAH, CHAR_03_LAURA
+VISUAL: Photorealistic cinematic 16:9, Laura places photo on empty chair, Sarah cannot touch it. Natural expressions, consistent faces and wardrobe. No subtitles, no on-screen text, no watermark, no readable signs or documents.
+DIALOGUE:
+LAURA: "He told me you were only his business partner."
+SARAH: "I was his wife. I built that house with him."
+
+CLIP_006
+REF_IMAGES: CHAR_01_SARAH, CHAR_04_DAVID
+VISUAL: Photorealistic cinematic 16:9, Side room, David closes door, Sarah grips chair. Natural expressions, consistent faces and wardrobe. No subtitles, no on-screen text, no watermark, no readable signs or documents.
+DIALOGUE:
+DAVID: "Breathe. We will check every claim she makes."
+SARAH: "She knew my name before I said it, David."
+
+CLIP_007
+REF_IMAGES: CHAR_01_SARAH, CHAR_03_LAURA
+VISUAL: Photorealistic cinematic 16:9, Laura waits in hallway, Sarah confronts her near window rain. Natural expressions, consistent faces and wardrobe. No subtitles, no on-screen text, no watermark, no readable signs or documents.
+DIALOGUE:
+SARAH: "If you loved him, why come today to destroy me?"
+LAURA: "I came because nobody told me he was dead."
+
+CLIP_008
+REF_IMAGES: CHAR_01_SARAH, CHAR_03_LAURA
+VISUAL: Photorealistic cinematic 16:9, Laura shows phone back to camera, unlit screen, Sarah looks away. Natural expressions, consistent faces and wardrobe. No subtitles, no on-screen text, no watermark, no readable signs or documents.
+DIALOGUE:
+LAURA: "His last message said he would finally choose me."
+SARAH: "Then he lied to both of us."
+
+CLIP_009
+REF_IMAGES: CHAR_04_DAVID, CHAR_03_LAURA
+VISUAL: Photorealistic cinematic 16:9, David studies Laura calmly, notebook closed in hand. Natural expressions, consistent faces and wardrobe. No subtitles, no on-screen text, no watermark, no readable signs or documents.
+DIALOGUE:
+DAVID: "Do you have a marriage certificate?"
+LAURA: "At my apartment. Michael kept copies of everything."
+
+CLIP_010
+REF_IMAGES: CHAR_01_SARAH, CHAR_04_DAVID
+VISUAL: Photorealistic cinematic 16:9, Sarah alone before casket, David beside her. Natural expressions, consistent faces and wardrobe. No subtitles, no on-screen text, no watermark, no readable signs or documents.
+DIALOGUE:
+SARAH: "I cannot bury a man I suddenly do not know."
+DAVID: "Then we bury him, and afterward we find the truth."
+
+CLIP_011
+REF_IMAGES: CHAR_01_SARAH, CHAR_03_LAURA
+VISUAL: Photorealistic cinematic 16:9, Outside funeral home steps, umbrellas, Laura blocks Sarah's path gently. Natural expressions, consistent faces and wardrobe. No subtitles, no on-screen text, no watermark, no readable signs or documents.
+DIALOGUE:
+LAURA: "He said the house would be mine if anything happened."
+SARAH: "The house is in my name, Laura."
+
+CLIP_012
+REF_IMAGES: CHAR_01_SARAH, CHAR_04_DAVID
+VISUAL: Photorealistic cinematic 16:9, Car interior parked, rain on windshield, Sarah holds funeral program face down. Natural expressions, consistent faces and wardrobe. No subtitles, no on-screen text, no watermark, no readable signs or documents.
+DIALOGUE:
+DAVID: "That claim about the house was rehearsed."
+SARAH: "Or Michael rehearsed it with her."
+
+CLIP_013
+REF_IMAGES: CHAR_01_SARAH
+VISUAL: Photorealistic cinematic 16:9, Empty living room, wedding photo on mantel, Sarah removes her black coat slowly. Natural expressions, consistent faces and wardrobe. No subtitles, no on-screen text, no watermark, no readable signs or documents.
+DIALOGUE:
+SARAH: "Twelve years, Michael. Was any of it real?"
+SARAH: "Answer me. Please, just answer me."
+
+CLIP_014
+REF_IMAGES: CHAR_01_SARAH, CHAR_04_DAVID
+VISUAL: Photorealistic cinematic 16:9, Kitchen table, two untouched coffees, David opens laptop back to camera. Natural expressions, consistent faces and wardrobe. No subtitles, no on-screen text, no watermark, no readable signs or documents.
+DIALOGUE:
+DAVID: "His work trips match the weekends she mentioned."
+SARAH: "Every trip. Every single one."
+
+CLIP_015
+REF_IMAGES: CHAR_01_SARAH, CHAR_04_DAVID
+VISUAL: Photorealistic cinematic 16:9, Sarah points at calendar with blank pages facing away. Natural expressions, consistent faces and wardrobe. No subtitles, no on-screen text, no watermark, no readable signs or documents.
+DIALOGUE:
+SARAH: "He called me every night from those trips."
+DAVID: "A man living two lives learns to sound normal."
+
+CLIP_016
+REF_IMAGES: CHAR_01_SARAH, CHAR_03_LAURA
+VISUAL: Photorealistic cinematic 16:9, Doorbell, Laura at front door holding Michael's jacket. Natural expressions, consistent faces and wardrobe. No subtitles, no on-screen text, no watermark, no readable signs or documents.
+DIALOGUE:
+LAURA: "He left this at my place last month."
+SARAH: "That jacket was in our closet last week."
+
+CLIP_017
+REF_IMAGES: CHAR_01_SARAH, CHAR_03_LAURA
+VISUAL: Photorealistic cinematic 16:9, Entryway, Sarah takes jacket, smells collar, eyes fill. Natural expressions, consistent faces and wardrobe. No subtitles, no on-screen text, no watermark, no readable signs or documents.
+DIALOGUE:
+LAURA: "I am not here to steal your memories."
+SARAH: "Then why does it feel like you already did?"
+
+CLIP_018
+REF_IMAGES: CHAR_04_DAVID, CHAR_03_LAURA
+VISUAL: Photorealistic cinematic 16:9, Porch, David questions Laura while Sarah listens inside doorway. Natural expressions, consistent faces and wardrobe. No subtitles, no on-screen text, no watermark, no readable signs or documents.
+DIALOGUE:
+DAVID: "When did Michael last stay with you?"
+LAURA: "Four nights before the crash."
+
+CLIP_019
+REF_IMAGES: CHAR_01_SARAH, CHAR_04_DAVID
+VISUAL: Photorealistic cinematic 16:9, Living room, Sarah folds jacket tightly. Natural expressions, consistent faces and wardrobe. No subtitles, no on-screen text, no watermark, no readable signs or documents.
+DIALOGUE:
+SARAH: "Four nights before, he told me he was in Denver."
+DAVID: "Denver was never on his work calendar."
+
+CLIP_020
+REF_IMAGES: CHAR_01_SARAH, CHAR_03_LAURA
+VISUAL: Photorealistic cinematic 16:9, Laura sits opposite Sarah, wedding photo between them face down. Natural expressions, consistent faces and wardrobe. No subtitles, no on-screen text, no watermark, no readable signs or documents.
+DIALOGUE:
+LAURA: "He said he would divorce you after the house sold."
+SARAH: "We were never selling this house."
+
+CLIP_021
+REF_IMAGES: CHAR_01_SARAH, CHAR_04_DAVID
+VISUAL: Photorealistic cinematic 16:9, David places unlabelled envelopes on table, Sarah opens one. Natural expressions, consistent faces and wardrobe. No subtitles, no on-screen text, no watermark, no readable signs or documents.
+DIALOGUE:
+DAVID: "These came from Michael's office drawer."
+SARAH: "Why would he hide bank letters from me?"
+
+CLIP_022
+REF_IMAGES: CHAR_01_SARAH, CHAR_04_DAVID
+VISUAL: Photorealistic cinematic 16:9, Close on Sarah reading blank-backed letter, David watches. Natural expressions, consistent faces and wardrobe. No subtitles, no on-screen text, no watermark, no readable signs or documents.
+DIALOGUE:
+SARAH: "A new account, opened eight months ago."
+DAVID: "Eight months is when the policy started too."
+
+CLIP_023
+REF_IMAGES: CHAR_01_SARAH, CHAR_04_DAVID
+VISUAL: Photorealistic cinematic 16:9, Sarah stands abruptly, chair scrapes. Natural expressions, consistent faces and wardrobe. No subtitles, no on-screen text, no watermark, no readable signs or documents.
+DIALOGUE:
+SARAH: "What policy, David?"
+DAVID: "Life insurance. Seven hundred fifty thousand dollars."
+
+CLIP_024
+REF_IMAGES: CHAR_01_SARAH, CHAR_04_DAVID
+VISUAL: Photorealistic cinematic 16:9, Kitchen, Sarah grips counter. Natural expressions, consistent faces and wardrobe. No subtitles, no on-screen text, no watermark, no readable signs or documents.
+DIALOGUE:
+SARAH: "He never told me about any policy."
+DAVID: "Because you are not the beneficiary, Sarah."
+
+CLIP_025
+REF_IMAGES: CHAR_01_SARAH, CHAR_03_LAURA
+VISUAL: Photorealistic cinematic 16:9, Laura enters kitchen doorway, overhearing, pale. Natural expressions, consistent faces and wardrobe. No subtitles, no on-screen text, no watermark, no readable signs or documents.
+DIALOGUE:
+LAURA: "I am. He changed it to my name."
+SARAH: "So my husband dies, and you get everything?"
+
+CLIP_026
+REF_IMAGES: CHAR_01_SARAH, CHAR_03_LAURA
+VISUAL: Photorealistic cinematic 16:9, Tense two-shot across kitchen island. Natural expressions, consistent faces and wardrobe. No subtitles, no on-screen text, no watermark, no readable signs or documents.
+DIALOGUE:
+LAURA: "I did not ask him to die for money."
+SARAH: "But you came to collect, didn't you?"
+
+CLIP_027
+REF_IMAGES: CHAR_04_DAVID, CHAR_03_LAURA
+VISUAL: Photorealistic cinematic 16:9, David steps in, calm lawyer tone. Natural expressions, consistent faces and wardrobe. No subtitles, no on-screen text, no watermark, no readable signs or documents.
+DIALOGUE:
+DAVID: "The insurer will investigate a death this sudden."
+LAURA: "Let them. I have nothing to hide."
+
+CLIP_028
+REF_IMAGES: CHAR_01_SARAH, CHAR_04_DAVID
+VISUAL: Photorealistic cinematic 16:9, Night living room, Sarah cannot sleep on sofa, David on phone back turned. Natural expressions, consistent faces and wardrobe. No subtitles, no on-screen text, no watermark, no readable signs or documents.
+DIALOGUE:
+DAVID: "The crash report has gaps I do not like."
+SARAH: "What gaps? Tell me everything."
+
+CLIP_029
+REF_IMAGES: CHAR_01_SARAH, CHAR_04_DAVID
+VISUAL: Photorealistic cinematic 16:9, David sits, unlabelled folder closed between them. Natural expressions, consistent faces and wardrobe. No subtitles, no on-screen text, no watermark, no readable signs or documents.
+DIALOGUE:
+DAVID: "Closed casket, fire damage, identified by his watch."
+SARAH: "Michael never wore that watch. It was broken."
+
+CLIP_030
+REF_IMAGES: CHAR_01_SARAH, CHAR_04_DAVID
+VISUAL: Photorealistic cinematic 16:9, Sarah rises, realization dawning. Natural expressions, consistent faces and wardrobe. No subtitles, no on-screen text, no watermark, no readable signs or documents.
+DIALOGUE:
+SARAH: "He kept that broken watch in his desk drawer."
+DAVID: "Then who was wearing it in that car?"
+
+CLIP_031
+REF_IMAGES: CHAR_01_SARAH, CHAR_03_LAURA
+VISUAL: Photorealistic cinematic 16:9, Next morning porch, Laura brings flowers, Sarah refuses them. Natural expressions, consistent faces and wardrobe. No subtitles, no on-screen text, no watermark, no readable signs or documents.
+DIALOGUE:
+LAURA: "I loved him too. Please believe that."
+SARAH: "Love does not explain a broken watch."
+
+CLIP_032
+REF_IMAGES: CHAR_01_SARAH, CHAR_03_LAURA
+VISUAL: Photorealistic cinematic 16:9, Laura's expression flickers, Sarah notices. Natural expressions, consistent faces and wardrobe. No subtitles, no on-screen text, no watermark, no readable signs or documents.
+DIALOGUE:
+LAURA: "What watch are you talking about?"
+SARAH: "The one they used to identify his body."
+
+CLIP_033
+REF_IMAGES: CHAR_04_DAVID, CHAR_03_LAURA
+VISUAL: Photorealistic cinematic 16:9, David arrives with coffee, studies Laura. Natural expressions, consistent faces and wardrobe. No subtitles, no on-screen text, no watermark, no readable signs or documents.
+DIALOGUE:
+DAVID: "You look frightened, Laura."
+LAURA: "I just lost my husband. Of course I am frightened."
+
+CLIP_034
+REF_IMAGES: CHAR_01_SARAH, CHAR_04_DAVID
+VISUAL: Photorealistic cinematic 16:9, Inside, Sarah watches Laura leave through curtains. Natural expressions, consistent faces and wardrobe. No subtitles, no on-screen text, no watermark, no readable signs or documents.
+DIALOGUE:
+SARAH: "She was frightened before I mentioned the watch."
+DAVID: "Then we watch her, carefully and legally."
+
+CLIP_035
+REF_IMAGES: CHAR_01_SARAH, CHAR_04_DAVID
+VISUAL: Photorealistic cinematic 16:9, David's office, blank-backed documents, Sarah signs nothing yet. Natural expressions, consistent faces and wardrobe. No subtitles, no on-screen text, no watermark, no readable signs or documents.
+DIALOGUE:
+DAVID: "I will request the full insurance file today."
+SARAH: "And I will go through every drawer at home."
+
+CLIP_036
+REF_IMAGES: CHAR_01_SARAH
+VISUAL: Photorealistic cinematic 16:9, Michael's home office, Sarah opens drawers, finds cufflink box empty. Natural expressions, consistent faces and wardrobe. No subtitles, no on-screen text, no watermark, no readable signs or documents.
+DIALOGUE:
+SARAH: "Your cufflinks are gone, Michael."
+SARAH: "Dead men do not pack, do they?"
+
+CLIP_037
+REF_IMAGES: CHAR_01_SARAH, CHAR_04_DAVID
+VISUAL: Photorealistic cinematic 16:9, Phone call split mood, Sarah in office, David voice calm. Natural expressions, consistent faces and wardrobe. No subtitles, no on-screen text, no watermark, no readable signs or documents.
+DIALOGUE:
+SARAH: "His passport is missing too."
+DAVID: "Do not touch anything else. I am coming over."
+
+CLIP_038
+REF_IMAGES: CHAR_01_SARAH, CHAR_04_DAVID
+VISUAL: Photorealistic cinematic 16:9, Office doorway, David photographs room with phone back to camera. Natural expressions, consistent faces and wardrobe. No subtitles, no on-screen text, no watermark, no readable signs or documents.
+DIALOGUE:
+DAVID: "Missing passport, missing cufflinks, broken watch."
+SARAH: "He planned to disappear, didn't he?"
+
+CLIP_039
+REF_IMAGES: CHAR_01_SARAH, CHAR_04_DAVID
+VISUAL: Photorealistic cinematic 16:9, Living room evening, Sarah holds Michael's photo face down. Natural expressions, consistent faces and wardrobe. No subtitles, no on-screen text, no watermark, no readable signs or documents.
+DIALOGUE:
+SARAH: "If he is alive, he let me grieve at his funeral."
+DAVID: "Then he is crueler than either of us imagined."
+
+CLIP_040
+REF_IMAGES: CHAR_01_SARAH, CHAR_04_DAVID
+VISUAL: Photorealistic cinematic 16:9, David closes folder, looks at camera-side Sarah. Natural expressions, consistent faces and wardrobe. No subtitles, no on-screen text, no watermark, no readable signs or documents.
+DIALOGUE:
+DAVID: "We need proof before we accuse anyone."
+SARAH: "Then help me find it, and please subscribe for part two of the truth."
+
+CLIP_041
+REF_IMAGES: CHAR_01_SARAH, CHAR_03_LAURA
+VISUAL: Photorealistic cinematic 16:9, Coffee shop, Laura sits across Sarah, nervous hands around cup. Natural expressions, consistent faces and wardrobe. No subtitles, no on-screen text, no watermark, no readable signs or documents.
+DIALOGUE:
+LAURA: "Why did you ask to meet me?"
+SARAH: "Tell me about the last time you saw Michael."
+
+CLIP_042
+REF_IMAGES: CHAR_01_SARAH, CHAR_03_LAURA
+VISUAL: Photorealistic cinematic 16:9, Close on Laura avoiding eye contact. Natural expressions, consistent faces and wardrobe. No subtitles, no on-screen text, no watermark, no readable signs or documents.
+DIALOGUE:
+LAURA: "He was nervous. He kept checking the door."
+SARAH: "Nervous about the crash, or about being caught?"
+
+CLIP_043
+REF_IMAGES: CHAR_01_SARAH, CHAR_03_LAURA
+VISUAL: Photorealistic cinematic 16:9, Sarah leans in, controlled anger. Natural expressions, consistent faces and wardrobe. No subtitles, no on-screen text, no watermark, no readable signs or documents.
+DIALOGUE:
+SARAH: "Did he talk about insurance that night?"
+LAURA: "He said soon we would never worry about money."
+
+CLIP_044
+REF_IMAGES: CHAR_04_DAVID, CHAR_03_LAURA
+VISUAL: Photorealistic cinematic 16:9, David joins table, places recorder face down. Natural expressions, consistent faces and wardrobe. No subtitles, no on-screen text, no watermark, no readable signs or documents.
+DIALOGUE:
+DAVID: "Soon is a strange word for a man about to die."
+LAURA: "I did not know he would die."
+
+CLIP_045
+REF_IMAGES: CHAR_01_SARAH, CHAR_03_LAURA
+VISUAL: Photorealistic cinematic 16:9, Outside coffee shop, Laura hurries away, Sarah watches. Natural expressions, consistent faces and wardrobe. No subtitles, no on-screen text, no watermark, no readable signs or documents.
+DIALOGUE:
+SARAH: "She is lying about something, David."
+DAVID: "But maybe not about loving him."
+
+CLIP_046
+REF_IMAGES: CHAR_01_SARAH, CHAR_04_DAVID
+VISUAL: Photorealistic cinematic 16:9, Car parked across from motel at dusk, Sarah and David watch Laura enter room. Natural expressions, consistent faces and wardrobe. No subtitles, no on-screen text, no watermark, no readable signs or documents.
+DIALOGUE:
+DAVID: "She checked into a motel under her maiden name."
+SARAH: "Why hide if she is only grieving?"
+
+CLIP_047
+REF_IMAGES: CHAR_01_SARAH, CHAR_04_DAVID
+VISUAL: Photorealistic cinematic 16:9, Motel parking lot, Laura carries grocery bag for two people. Natural expressions, consistent faces and wardrobe. No subtitles, no on-screen text, no watermark, no readable signs or documents.
+DIALOGUE:
+SARAH: "That is food for two, David."
+DAVID: "Or she is stress eating. We need more."
+
+CLIP_048
+REF_IMAGES: CHAR_01_SARAH, CHAR_04_DAVID
+VISUAL: Photorealistic cinematic 16:9, Night, motel window curtains move, male silhouette passes blurred. Natural expressions, consistent faces and wardrobe. No subtitles, no on-screen text, no watermark, no readable signs or documents.
+DIALOGUE:
+SARAH: "Did you see that? A man is in there."
+DAVID: "I saw a shadow. Do not run in there, Sarah."
+
+CLIP_049
+REF_IMAGES: CHAR_01_SARAH, CHAR_04_DAVID
+VISUAL: Photorealistic cinematic 16:9, Sarah grips car door handle, David stops her gently. Natural expressions, consistent faces and wardrobe. No subtitles, no on-screen text, no watermark, no readable signs or documents.
+DIALOGUE:
+SARAH: "That shadow moved like Michael."
+DAVID: "If it is him, he will run if we rush."
+
+CLIP_050
+REF_IMAGES: CHAR_01_SARAH, CHAR_04_DAVID
+VISUAL: Photorealistic cinematic 16:9, Dawn, Laura leaves motel alone, Sarah exhausted in car. Natural expressions, consistent faces and wardrobe. No subtitles, no on-screen text, no watermark, no readable signs or documents.
+DIALOGUE:
+DAVID: "No man came out all night."
+SARAH: "Then he is still inside, waiting."
+
+CLIP_051
+REF_IMAGES: CHAR_01_SARAH, CHAR_03_LAURA
+VISUAL: Photorealistic cinematic 16:9, Motel corridor, Sarah confronts Laura at door. Natural expressions, consistent faces and wardrobe. No subtitles, no on-screen text, no watermark, no readable signs or documents.
+DIALOGUE:
+SARAH: "Who is in that room, Laura?"
+LAURA: "Nobody. I came here to be alone."
+
+CLIP_052
+REF_IMAGES: CHAR_01_SARAH, CHAR_03_LAURA
+VISUAL: Photorealistic cinematic 16:9, Laura blocks door, Sarah hears cough inside, freezes. Natural expressions, consistent faces and wardrobe. No subtitles, no on-screen text, no watermark, no readable signs or documents.
+DIALOGUE:
+SARAH: "That cough. I know that cough."
+LAURA: "You are hearing what grief wants you to hear."
+
+CLIP_053
+REF_IMAGES: CHAR_04_DAVID, CHAR_03_LAURA
+VISUAL: Photorealistic cinematic 16:9, David arrives, Laura slams door, corridor empty. Natural expressions, consistent faces and wardrobe. No subtitles, no on-screen text, no watermark, no readable signs or documents.
+DIALOGUE:
+DAVID: "She panicked when you mentioned the cough."
+SARAH: "Michael coughs like that every winter."
+
+CLIP_054
+REF_IMAGES: CHAR_01_SARAH, CHAR_04_DAVID
+VISUAL: Photorealistic cinematic 16:9, Law office, David reads blank-backed letter, Sarah pacing. Natural expressions, consistent faces and wardrobe. No subtitles, no on-screen text, no watermark, no readable signs or documents.
+DIALOGUE:
+DAVID: "The insurer froze the payout for investigation."
+SARAH: "Good. Nobody profits from my funeral tears."
+
+CLIP_055
+REF_IMAGES: CHAR_01_SARAH, CHAR_04_DAVID
+VISUAL: Photorealistic cinematic 16:9, David shows unlabelled envelope, Sarah takes it. Natural expressions, consistent faces and wardrobe. No subtitles, no on-screen text, no watermark, no readable signs or documents.
+DIALOGUE:
+DAVID: "They found the beneficiary change was filed online."
+SARAH: "From where? Michael hated computers."
+
+CLIP_056
+REF_IMAGES: CHAR_01_SARAH, CHAR_04_DAVID
+VISUAL: Photorealistic cinematic 16:9, Sarah sits slowly, realization. Natural expressions, consistent faces and wardrobe. No subtitles, no on-screen text, no watermark, no readable signs or documents.
+DIALOGUE:
+SARAH: "Laura filed it for him, didn't she?"
+DAVID: "Or someone used his login from her apartment."
+
+CLIP_057
+REF_IMAGES: CHAR_01_SARAH, CHAR_03_LAURA
+VISUAL: Photorealistic cinematic 16:9, Laura's apartment doorway, Sarah holds Michael's jacket. Natural expressions, consistent faces and wardrobe. No subtitles, no on-screen text, no watermark, no readable signs or documents.
+DIALOGUE:
+SARAH: "You filed the insurance change, Laura."
+LAURA: "Michael asked me to help him with forms."
+
+CLIP_058
+REF_IMAGES: CHAR_01_SARAH, CHAR_03_LAURA
+VISUAL: Photorealistic cinematic 16:9, Apartment living room, boxes half packed. Natural expressions, consistent faces and wardrobe. No subtitles, no on-screen text, no watermark, no readable signs or documents.
+DIALOGUE:
+LAURA: "We were going to start over somewhere warm."
+SARAH: "With my husband and seven hundred fifty thousand dollars."
+
+CLIP_059
+REF_IMAGES: CHAR_01_SARAH, CHAR_03_LAURA
+VISUAL: Photorealistic cinematic 16:9, Laura breaks down crying, Sarah unmoved. Natural expressions, consistent faces and wardrobe. No subtitles, no on-screen text, no watermark, no readable signs or documents.
+DIALOGUE:
+LAURA: "He said you would be fine. You had the house."
+SARAH: "I had a husband I buried, Laura."
+
+CLIP_060
+REF_IMAGES: CHAR_01_SARAH, CHAR_04_DAVID
+VISUAL: Photorealistic cinematic 16:9, Stairwell outside apartment, David meets Sarah. Natural expressions, consistent faces and wardrobe. No subtitles, no on-screen text, no watermark, no readable signs or documents.
+DIALOGUE:
+DAVID: "She admitted they planned to leave together."
+SARAH: "But not that he faked his death. Not yet."
+
