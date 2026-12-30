@@ -1,419 +1,419 @@
 CLIP_061
-Visual: Cinematic close two-shot in Emma's living room, late afternoon light through curtains, Emma in a grey coat clutching a bundle of old letters, Robert in a dark coat standing before her with tears in his eyes. No subtitles, no on-screen text, no watermark, no readable signs/documents.
+Visual: Cinematic close two-shot in Emma's empty living room, late afternoon light through bare windows, Emma in a grey coat clutching a bundle of old letters, Robert in a dark coat standing before her with tears in his eyes. No subtitles, no on-screen text, no watermark, no readable signs or documents.
 REF_IMAGES: EMMA, ROBERT
 Dialogue:
-ROBERT: "Emma, I didn't buy this house as a stranger. I'm your father."
-EMMA: "No. My father died ten years ago. Don't say that to me."
+ROBERT: "I'm not a stranger, Emma. I'm your father."
+EMMA: "No. My father died when I was six. Don't say that."
 
 CLIP_062
-Visual: Cinematic over-the-shoulder shot, Emma stepping back toward the fireplace, shaking her head, Robert keeping a respectful distance with his hands raised gently. No subtitles, no on-screen text, no watermark, no readable signs/documents.
+Visual: Cinematic over-the-shoulder shot in the empty living room, Emma stepping back toward the bare fireplace, shaking her head, Robert keeping a respectful distance with his hands raised gently. No subtitles, no on-screen text, no watermark, no readable signs or documents.
 REF_IMAGES: EMMA, ROBERT
 Dialogue:
-ROBERT: "Your mother told you I died after our divorce. It wasn't true, Emmie."
-EMMA: "Nobody has called me that since I was six years old."
+ROBERT: "Your mother told you I died. It wasn't true, Emmie."
+EMMA: "Only my father ever called me that."
 
 CLIP_063
-Visual: Cinematic close-up on Emma's stunned face, then Robert gesturing sadly toward an old framed childhood photograph on the mantel with its image turned away from camera. No subtitles, no on-screen text, no watermark, no readable signs/documents.
+Visual: Cinematic close-up on Emma's stunned face, then Robert taking a small worn photograph from his wallet, its image turned away from camera. No subtitles, no on-screen text, no watermark, no readable signs or documents.
 REF_IMAGES: EMMA, ROBERT
 Dialogue:
-ROBERT: "You fell off your red bicycle and scraped your left knee. I carried you home crying."
-EMMA: "I still have that scar. How could you know that unless..."
+ROBERT: "You fell off your red bicycle. I carried you home."
+EMMA: "I still have the scar on my knee. It's really you."
 
 CLIP_064
-Visual: Cinematic wide shot of the quiet living room, Emma sinking onto the sofa, Robert sitting far from her in an armchair, both avoiding eye contact as grief settles in. No subtitles, no on-screen text, no watermark, no readable signs/documents.
+Visual: Cinematic wide shot of the empty living room, Emma sinking down to sit on the wide window ledge, Robert standing far across the bare floor, both avoiding eye contact as grief settles in. No subtitles, no on-screen text, no watermark, no readable signs or documents.
 REF_IMAGES: EMMA, ROBERT
 Dialogue:
-ROBERT: "Our divorce was bitter, and your mother wanted me erased from your life."
-EMMA: "She let me grieve a man who was alive all this time?"
+ROBERT: "Our divorce was bitter. Your mother wanted me erased."
+EMMA: "She let me grieve a man who was still alive?"
 
 CLIP_065
-Visual: Cinematic close-up of Emma's trembling hands holding the bundle of unopened letters in her lap, Robert watching her with quiet shame. No subtitles, no on-screen text, no watermark, no readable signs/documents.
+Visual: Cinematic close-up of Emma's trembling hands holding the bundle of old letters in her lap on the window ledge, Robert watching her with quiet shame. No subtitles, no on-screen text, no watermark, no readable signs or documents.
 REF_IMAGES: EMMA, ROBERT
 Dialogue:
-ROBERT: "I wrote to you every birthday, every Christmas, for ten years."
-EMMA: "And I never saw a single one. I thought you never loved me."
+ROBERT: "I wrote every birthday. Your mother sent them all back."
+EMMA: "And I never knew. I thought I had no one left."
 
 CLIP_066
-Visual: Cinematic medium shot, Emma looking toward Ryan's study doorway, anger rising through her tears as she grips the letters tighter. No subtitles, no on-screen text, no watermark, no readable signs/documents.
+Visual: Cinematic medium shot, Emma looking toward Ryan's study doorway, anger rising through her tears as she grips the letters tighter. No subtitles, no on-screen text, no watermark, no readable signs or documents.
 REF_IMAGES: EMMA, ROBERT
 Dialogue:
-EMMA: "These were hidden in Ryan's desk. He kept them from me."
-ROBERT: "He blocked my calls too. Every time I tried to reach you, he stood in the way."
+EMMA: "After Mom died, the letters reached here. Ryan hid them."
+ROBERT: "He blocked my calls too. Every single time."
 
 CLIP_067
-Visual: Cinematic two-shot by the front window, Robert looking out at the street, Emma standing beside him still holding the letters. No subtitles, no on-screen text, no watermark, no readable signs/documents.
+Visual: Cinematic two-shot by the front window, Robert looking out at the street, Emma standing beside him still holding the letters. No subtitles, no on-screen text, no watermark, no readable signs or documents.
 REF_IMAGES: EMMA, ROBERT
 Dialogue:
-EMMA: "Then why buy my house through a trust, under another name?"
-ROBERT: "I saw the listing, recognised this house, and knew something was terribly wrong."
+EMMA: "Then why buy my house under another name?"
+ROBERT: "I saw the listing, knew this house, and knew something was wrong."
 
 CLIP_068
-Visual: Cinematic close-up, Emma turning on Robert with raw anger, tears streaming, Robert absorbing her words without defending himself. No subtitles, no on-screen text, no watermark, no readable signs/documents.
+Visual: Cinematic close-up, Emma turning on Robert with raw anger, tears streaming, Robert absorbing her words without defending himself. No subtitles, no on-screen text, no watermark, no readable signs or documents.
 REF_IMAGES: EMMA, ROBERT
 Dialogue:
-EMMA: "Where were you when I needed a father? At my wedding? In that hospital?"
-ROBERT: "I tried, Emma. God knows I tried, and I failed you anyway."
+EMMA: "Where were you at my wedding? In that hospital?"
+ROBERT: "I tried, Emma. And I failed you anyway."
 
 CLIP_069
-Visual: Cinematic slow push-in on Emma wiping her tears, torn between grief for her late mother and anger at the lie, Robert waiting silently. No subtitles, no on-screen text, no watermark, no readable signs/documents.
+Visual: Cinematic slow push-in on Emma wiping her tears, torn between grief for her late mother and anger at the lie, Robert waiting silently. No subtitles, no on-screen text, no watermark, no readable signs or documents.
 REF_IMAGES: EMMA, ROBERT
 Dialogue:
-EMMA: "I can't forgive you today. I can't even forgive her today."
-ROBERT: "I'm not asking you to. I only want you safe in your own home."
+EMMA: "I can't forgive you today. I can't even forgive her."
+ROBERT: "I'm not asking you to. I only want you safe."
 
 CLIP_070
-Visual: Cinematic wide shot, Emma standing in the centre of her living room looking around at her home with new determination, Robert rising slowly behind her. No subtitles, no on-screen text, no watermark, no readable signs/documents.
+Visual: Cinematic wide shot, Emma standing in the center of her empty living room looking around at her home with new determination, Robert waiting behind her. No subtitles, no on-screen text, no watermark, no readable signs or documents.
 REF_IMAGES: EMMA, ROBERT
 Dialogue:
-EMMA: "Ryan sold my home while I was in a coma. He will not get away with it."
-ROBERT: "Then let me show you what I found before I bought it."
+EMMA: "He sold my home while I was in a coma. He'll answer for it."
+ROBERT: "Then let me show you what I found."
 
 CLIP_071
-Visual: Cinematic medium shot at the kitchen table, Robert placing a plain closed folder between them, Emma sitting opposite with her arms folded protectively. No subtitles, no on-screen text, no watermark, no readable signs/documents.
+Visual: Cinematic medium shot in the bare kitchen, Robert placing a plain closed folder on a small folding table he brought in, Emma on a folding chair opposite with her arms folded protectively. No subtitles, no on-screen text, no watermark, no readable signs or documents.
 REF_IMAGES: EMMA, ROBERT
 Dialogue:
-ROBERT: "I bought through the trust to stop Ryan disappearing with the money."
-EMMA: "Four hundred and twenty thousand dollars. My whole life, sold behind my back."
+ROBERT: "I bought it to stop Ryan disappearing with the money."
+EMMA: "Four hundred and twenty thousand dollars. My whole life."
 
 CLIP_072
-Visual: Cinematic close-up of Robert's phone lying face-down on the table beside the folder, Emma staring at it with dread. No subtitles, no on-screen text, no watermark, no readable signs/documents.
+Visual: Cinematic close-up of Robert's phone lying face-down on the small folding table beside the folder, Emma staring at it with dread. No subtitles, no on-screen text, no watermark, no readable signs or documents.
 REF_IMAGES: EMMA, ROBERT
 Dialogue:
-ROBERT: "Before the sale closed, I recorded Ryan talking about the power of attorney."
-EMMA: "Play it. I need to hear it from his own mouth."
+ROBERT: "Before closing, I recorded Ryan talking about the power of attorney."
+EMMA: "Play it. I need to hear him say it."
 
 CLIP_073
-Visual: Cinematic close two-shot, Emma and Robert listening in silence to a phone speaker on the table, Emma's face crumpling as her husband's recorded voice fills the room. No subtitles, no on-screen text, no watermark, no readable signs/documents.
+Visual: Cinematic close two-shot at the small folding table, Emma and Robert listening to a phone speaker, Emma's face crumpling as her husband's recorded voice fills the bare kitchen. Ryan's voice is heard only through the phone speaker, Ryan is not visible, and nobody on screen moves their lips during that line. No subtitles, no on-screen text, no watermark, no readable signs or documents.
 REF_IMAGES: EMMA, ROBERT
 Dialogue:
-RYAN: "She was in a coma for three weeks. I signed her name myself, nobody will check."
-EMMA: "Three weeks unconscious, and he was forging my signature."
+RYAN: "She's in a coma. I signed her name myself. Nobody will check."
+EMMA: "I was fighting to live, and he was forging my name."
 
 CLIP_074
-Visual: Cinematic medium shot, Emma standing abruptly from the table, grief hardening into resolve, Robert looking up at her. No subtitles, no on-screen text, no watermark, no readable signs/documents.
+Visual: Cinematic medium shot, Emma standing abruptly from the small folding table, grief hardening into resolve, Robert looking up at her. No subtitles, no on-screen text, no watermark, no readable signs or documents.
 REF_IMAGES: EMMA, ROBERT
 Dialogue:
-EMMA: "I'm taking this to the police and a lawyer. I'm fighting for my house."
-ROBERT: "I'll stand beside you through all of it, if you'll let me."
+EMMA: "I'm taking this to the police and a lawyer."
+ROBERT: "And I'll stand beside you, if you'll let me."
 
 CLIP_075
-Visual: Cinematic close-up of Emma's phone buzzing on the table with its screen turned away, Emma reading it with shaking hands, Robert leaning in with concern. No subtitles, no on-screen text, no watermark, no readable signs/documents.
+Visual: Cinematic close-up of Emma picking up her buzzing phone from the small folding table, screen turned away from camera, reading with shaking hands, Robert leaning in with concern. No subtitles, no on-screen text, no watermark, no readable signs or documents.
 REF_IMAGES: EMMA, ROBERT
 Dialogue:
-EMMA: "Ryan just texted me. He says if I cause trouble, I'll regret it."
-ROBERT: "Save every message. Threats only prove he knows he's guilty."
+EMMA: "He says if I cause trouble, I'll regret it."
+ROBERT: "Save that message. Threats only prove he's scared."
 
 CLIP_076
-Visual: Cinematic two-shot in the hallway, Robert speaking quietly on his phone with his back partly turned, Emma listening from the doorway. No subtitles, no on-screen text, no watermark, no readable signs/documents.
+Visual: Cinematic two-shot in the hallway, Robert speaking quietly on his phone with his back partly turned, Emma listening from the doorway. No subtitles, no on-screen text, no watermark, no readable signs or documents.
 REF_IMAGES: EMMA, ROBERT
 Dialogue:
-ROBERT: "The trust's lawyer has frozen the sale money until the forgery is investigated."
-EMMA: "Good. Let Ryan feel what it's like to lose everything."
+ROBERT: "The lawyer froze the sale money until this is investigated."
+EMMA: "Good. Let Ryan feel what losing everything is like."
 
 CLIP_077
-Visual: Cinematic shot in a sleek apartment at night, Vanessa in a red coat pacing with her phone, Ryan lounging on the sofa avoiding her eyes. No subtitles, no on-screen text, no watermark, no readable signs/documents.
+Visual: Cinematic shot in a sleek apartment at night, Vanessa in a red coat pacing with her phone, Ryan lounging on the sofa avoiding her eyes. No subtitles, no on-screen text, no watermark, no readable signs or documents.
 REF_IMAGES: VANESSA, RYAN
 Dialogue:
 VANESSA: "The money is frozen, Ryan. The bank won't release a single dollar."
 RYAN: "It's a paperwork delay. Stop panicking over nothing."
 
 CLIP_078
-Visual: Cinematic close two-shot, Vanessa standing over Ryan, suspicion growing, Ryan forcing a smile that does not reach his eyes. No subtitles, no on-screen text, no watermark, no readable signs/documents.
+Visual: Cinematic close two-shot, Vanessa standing over Ryan, suspicion growing, Ryan forcing a smile that does not reach his eyes. No subtitles, no on-screen text, no watermark, no readable signs or documents.
 REF_IMAGES: VANESSA, RYAN
 Dialogue:
-VANESSA: "You promised we'd leave this week with four hundred and twenty thousand dollars."
-RYAN: "And we will. You just have to trust me a little longer."
+VANESSA: "You promised we'd leave this week with all of it."
+RYAN: "We will. I still have cash hidden away. Just trust me."
 
 CLIP_079
-Visual: Cinematic close-up on Vanessa alone by the apartment window, city lights behind her, doubt and fear crossing her face as she looks at her phone. No subtitles, no on-screen text, no watermark, no readable signs/documents.
+Visual: Cinematic close-up on Vanessa alone by the apartment window, city lights behind her, doubt and fear crossing her face as she looks at her phone. No subtitles, no on-screen text, no watermark, no readable signs or documents.
 REF_IMAGES: VANESSA
 Dialogue:
 VANESSA: "Emma never signed anything in front of me. Ryan brought every paper himself."
 VANESSA: "What have I helped him do?"
 
 CLIP_080
-Visual: Cinematic warm close-up of Emma at her front door in the evening, Robert beside her, Emma looking directly ahead with quiet courage as she speaks. No subtitles, no on-screen text, no watermark, no readable signs/documents.
+Visual: Cinematic warm close-up of Emma at her front door in the evening, Robert beside her, Emma looking out at the quiet street with calm courage. No subtitles, no on-screen text, no watermark, no readable signs or documents.
 REF_IMAGES: EMMA, ROBERT
 Dialogue:
-ROBERT: "Tomorrow we meet Vanessa. She may be the witness who ends this."
-EMMA: "Please subscribe and stay with me until the truth comes out."
+ROBERT: "Tomorrow we meet Vanessa. She could be our witness."
+EMMA: "She helped him take my home. Now she can help me get it back."
 
 CLIP_081
-Visual: Cinematic wide shot of a quiet café corner, Emma and Robert seated at a small table, Vanessa in a red coat hesitating before sitting down opposite them. No subtitles, no on-screen text, no watermark, no readable signs/documents.
+Visual: Cinematic wide shot of a quiet café corner, Emma and Robert seated at a small table, Vanessa in a red coat hesitating before sitting down opposite them. No subtitles, no on-screen text, no watermark, no readable signs or documents.
 REF_IMAGES: EMMA, ROBERT, VANESSA
 Dialogue:
 VANESSA: "I shouldn't be here. Ryan would lose his mind if he knew."
 EMMA: "Ryan already tried to bury my life. Sit down, Vanessa."
 
 CLIP_082
-Visual: Cinematic close three-shot at the café table, Vanessa clutching her handbag defensively, Emma leaning forward, Robert calm and watchful. No subtitles, no on-screen text, no watermark, no readable signs/documents.
+Visual: Cinematic close three-shot at the café table, Vanessa clutching her handbag defensively, Emma leaning forward, Robert calm and watchful. No subtitles, no on-screen text, no watermark, no readable signs or documents.
 REF_IMAGES: EMMA, ROBERT, VANESSA
 Dialogue:
 VANESSA: "I only listed the house. I never touched any legal papers."
 ROBERT: "Then tell us who did, and you may still save yourself."
 
 CLIP_083
-Visual: Cinematic close-up on Vanessa's guilty face, tears forming, Emma listening with controlled anger across the table. No subtitles, no on-screen text, no watermark, no readable signs/documents.
+Visual: Cinematic close-up on Vanessa's guilty face, tears forming, Emma listening with controlled anger across the table. No subtitles, no on-screen text, no watermark, no readable signs or documents.
 REF_IMAGES: EMMA, VANESSA
 Dialogue:
 VANESSA: "Ryan forged the power of attorney. He brought it to me already signed."
 EMMA: "With my name, while I lay unconscious in a hospital bed."
 
 CLIP_084
-Visual: Cinematic medium shot, Vanessa shaking her head in shame, Robert sliding a glass of water toward her without a word. No subtitles, no on-screen text, no watermark, no readable signs/documents.
+Visual: Cinematic medium shot, Vanessa shaking her head in shame, Robert sliding a glass of water toward her without a word. No subtitles, no on-screen text, no watermark, no readable signs or documents.
 REF_IMAGES: ROBERT, VANESSA
 Dialogue:
-VANESSA: "He told me you had agreed to sell and gone abroad to recover."
-ROBERT: "She was in a coma for three weeks. He counted on her never waking up."
+VANESSA: "He told me you signed before the crash. I wanted to believe him."
+ROBERT: "And you listed her house while she lay in a coma."
 
 CLIP_085
-Visual: Cinematic close two-shot, Emma's eyes filling as Vanessa finally meets her gaze and breaks down. No subtitles, no on-screen text, no watermark, no readable signs/documents.
+Visual: Cinematic close two-shot, Emma's eyes filling as Vanessa finally meets her gaze and breaks down. No subtitles, no on-screen text, no watermark, no readable signs or documents.
 REF_IMAGES: EMMA, VANESSA
 Dialogue:
 VANESSA: "I suspected something was wrong, and I stayed silent. I'm so sorry."
 EMMA: "Sorry won't give me back those three weeks, Vanessa."
 
 CLIP_086
-Visual: Cinematic shot at the café table, Vanessa pulling a plain envelope from her bag and pushing it toward Emma with trembling hands. No subtitles, no on-screen text, no watermark, no readable signs/documents.
+Visual: Cinematic shot at the café table, Vanessa pulling a plain envelope from her bag and pushing it toward Emma with trembling hands. No subtitles, no on-screen text, no watermark, no readable signs or documents.
 REF_IMAGES: EMMA, ROBERT, VANESSA
 Dialogue:
-VANESSA: "Ryan booked one ticket, in his name only. He was leaving me too."
-EMMA: "He planned to take all four hundred and twenty thousand and vanish alone."
+VANESSA: "Ryan booked one ticket, in his name only."
+EMMA: "So he was leaving you too. With everything."
 
 CLIP_087
-Visual: Cinematic close-up on Vanessa straightening in her chair, fear giving way to resolve, Emma and Robert exchanging a glance. No subtitles, no on-screen text, no watermark, no readable signs/documents.
+Visual: Cinematic close-up on Vanessa straightening in her chair, fear giving way to resolve, Emma and Robert exchanging a glance. No subtitles, no on-screen text, no watermark, no readable signs or documents.
 REF_IMAGES: EMMA, ROBERT, VANESSA
 Dialogue:
 VANESSA: "I'll testify. I kept his messages, and I'll hand over everything."
-ROBERT: "That testimony, with my recording, will bury his lies."
+ROBERT: "With our recordings, that ends his lies."
 
 CLIP_088
-Visual: Cinematic medium shot outside the café, Emma and Vanessa standing apart on the pavement, Robert waiting a few steps behind Emma. No subtitles, no on-screen text, no watermark, no readable signs/documents.
+Visual: Cinematic medium shot outside the café, Emma and Vanessa standing apart on the sidewalk, Robert waiting a few steps behind Emma. No subtitles, no on-screen text, no watermark, no readable signs or documents.
 REF_IMAGES: EMMA, ROBERT, VANESSA
 Dialogue:
 EMMA: "I may never forgive you, but telling the truth is a start."
 VANESSA: "It's more than Ryan ever gave either of us."
 
 CLIP_089
-Visual: Cinematic shot in Vanessa's apartment doorway at night, Vanessa on her phone looking frightened, Ryan's voice implied through her reaction as she backs against the wall. No subtitles, no on-screen text, no watermark, no readable signs/documents.
+Visual: Cinematic shot in Vanessa's apartment at night, Vanessa in her red coat speaking into her phone with a steady voice, deliberately setting a trap, then lowering the phone with a slow breath. No subtitles, no on-screen text, no watermark, no readable signs or documents.
 REF_IMAGES: VANESSA
 Dialogue:
-VANESSA: "Ryan, the buyer wasn't some investor. It was Emma's father."
-VANESSA: "He bought it through a trust to protect her from you."
+VANESSA: "Ryan, the buyer was Emma's father. He knows everything."
+VANESSA: "If you left anything in that house, get it tonight."
 
 CLIP_090
-Visual: Cinematic dark shot of Ryan alone in a parked car at night, gripping the steering wheel, fury and panic on his face as he stares toward Emma's street. No subtitles, no on-screen text, no watermark, no readable signs/documents.
+Visual: Cinematic dark shot of Ryan alone in a parked car at night, gripping the steering wheel, fury and panic on his face as he stares toward Emma's street. No subtitles, no on-screen text, no watermark, no readable signs or documents.
 REF_IMAGES: RYAN
 Dialogue:
 RYAN: "Her father? That old man ruined everything."
-RYAN: "The cash I hid in that house is still mine. I'm getting it tonight."
+RYAN: "My cash is still under that study floor. I'm getting it tonight."
 
 CLIP_091
-Visual: Cinematic night shot inside Emma's dark study, Ryan slipping in through the back door with a small torch, moving toward a desk drawer, unaware he is watched. No subtitles, no on-screen text, no watermark, no readable signs/documents.
+Visual: Cinematic night shot inside Emma's dark study, Ryan climbing in through the window with a small flashlight, kneeling to lift a loose floorboard beside the old desk, unaware he is watched. No subtitles, no on-screen text, no watermark, no readable signs or documents.
 REF_IMAGES: RYAN
 Dialogue:
-RYAN: "Come on, come on. The cash and the papers are right here."
+RYAN: "Come on, come on. It's right here."
 RYAN: "One more minute and I'm gone for good."
 
 CLIP_092
-Visual: Cinematic dramatic shot as the study light snaps on, Emma in her grey coat standing in the doorway, Ryan freezing with his hand in the drawer. No subtitles, no on-screen text, no watermark, no readable signs/documents.
+Visual: Cinematic dramatic shot as the study light snaps on, Emma in her grey coat standing in the doorway, Ryan freezing on his knees beside the lifted floorboard. No subtitles, no on-screen text, no watermark, no readable signs or documents.
 REF_IMAGES: EMMA, RYAN
 Dialogue:
 EMMA: "Looking for the money you stole from your unconscious wife?"
 RYAN: "Emma, wait. This isn't what it looks like."
 
 CLIP_093
-Visual: Cinematic medium shot, Robert stepping into the doorway beside Emma in his dark coat, Ryan backing toward the desk, cornered. No subtitles, no on-screen text, no watermark, no readable signs/documents.
+Visual: Cinematic medium shot, Robert stepping into the doorway beside Emma in his dark coat, Ryan backing toward the desk, cornered. No subtitles, no on-screen text, no watermark, no readable signs or documents.
 REF_IMAGES: EMMA, ROBERT, RYAN
 Dialogue:
-ROBERT: "Step away from the desk, Ryan. It's over."
+ROBERT: "Step back, Ryan. It's over."
 RYAN: "You. You set me up with that trust, didn't you?"
 
 CLIP_094
-Visual: Cinematic close three-shot in the study, Ryan gesturing desperately between Emma and Robert, trying to shift the blame. No subtitles, no on-screen text, no watermark, no readable signs/documents.
+Visual: Cinematic close three-shot in the study, Ryan gesturing desperately between Emma and Robert, trying to shift the blame. No subtitles, no on-screen text, no watermark, no readable signs or documents.
 REF_IMAGES: EMMA, ROBERT, RYAN
 Dialogue:
 RYAN: "Your mother poisoned you against him, Emma. I was protecting you."
 EMMA: "Don't you dare hide behind my late mother."
 
 CLIP_095
-Visual: Cinematic close-up on Emma confronting Ryan face to face, steady and unafraid, Robert standing guard behind her. No subtitles, no on-screen text, no watermark, no readable signs/documents.
+Visual: Cinematic close-up on Emma confronting Ryan face to face, steady and unafraid, Robert standing guard behind her. No subtitles, no on-screen text, no watermark, no readable signs or documents.
 REF_IMAGES: EMMA, ROBERT, RYAN
 Dialogue:
-RYAN: "You signed those papers before the crash. You just don't remember."
-EMMA: "I was in a coma for three weeks. I signed nothing, and you know it."
+RYAN: "You signed those papers before the crash. You just forgot."
+EMMA: "I signed nothing, Ryan. And you know it."
 
 CLIP_096
-Visual: Cinematic shot of Robert holding up his phone on speaker, Ryan's recorded confession playing, Ryan's face draining of colour as Emma watches him. No subtitles, no on-screen text, no watermark, no readable signs/documents.
+Visual: Cinematic shot of Robert holding up his phone on speaker, Ryan's recorded voice playing from the phone while Ryan's lips stay closed and his face drains of color, Emma watching him. No subtitles, no on-screen text, no watermark, no readable signs or documents.
 REF_IMAGES: EMMA, ROBERT, RYAN
 Dialogue:
-RYAN: "She was in a coma. I forged her signature on the power of attorney myself."
+RYAN: "She's in a coma. I signed her name myself."
 ROBERT: "Your own voice, Ryan. Shall I play it again?"
 
 CLIP_097
-Visual: Cinematic close-up of Ryan sinking into the desk chair, head in his hands, bravado collapsing into despair. No subtitles, no on-screen text, no watermark, no readable signs/documents.
+Visual: Cinematic close-up of Ryan sinking down to sit on the edge of the old desk, head in his hands, bravado collapsing into despair. No subtitles, no on-screen text, no watermark, no readable signs or documents.
 REF_IMAGES: RYAN
 Dialogue:
 RYAN: "I was drowning in debt. I thought she'd never find out."
 RYAN: "I never meant for it to go this far."
 
 CLIP_098
-Visual: Cinematic shot of the study doorway as Vanessa in her red coat arrives breathlessly, Emma and Robert turning toward her, Ryan rising in shock. No subtitles, no on-screen text, no watermark, no readable signs/documents.
+Visual: Cinematic shot of the study doorway as Vanessa in her red coat arrives breathlessly, Emma and Robert turning toward her, Ryan rising in shock. No subtitles, no on-screen text, no watermark, no readable signs or documents.
 REF_IMAGES: EMMA, ROBERT, VANESSA
 Dialogue:
 VANESSA: "I followed him here. I knew he'd come back for the cash."
 EMMA: "Then stay, Vanessa. Finish what you started at the café."
 
 CLIP_099
-Visual: Cinematic close shot of Vanessa speaking into her phone on speaker, Emma and Robert listening beside her, no other faces visible. No subtitles, no on-screen text, no watermark, no readable signs/documents.
+Visual: Cinematic close shot of Vanessa speaking into her phone on speaker, Emma and Robert listening beside her, no other faces visible. No subtitles, no on-screen text, no watermark, no readable signs or documents.
 REF_IMAGES: EMMA, ROBERT, VANESSA
 Dialogue:
 VANESSA: "Yes, officer. Ryan forged Emma's signature. I listed the house for him."
 VANESSA: "I'll testify to all of it. Every word is true."
 
 CLIP_100
-Visual: Cinematic wide shot of the study, Ryan standing alone by the desk, Emma, Robert and Vanessa facing him together in the doorway light. No subtitles, no on-screen text, no watermark, no readable signs/documents.
+Visual: Cinematic wide shot of the study, Ryan standing alone by the desk, Emma and Robert facing him together in the doorway light. No subtitles, no on-screen text, no watermark, no readable signs or documents.
 REF_IMAGES: EMMA, ROBERT, RYAN
 Dialogue:
-RYAN: "You all planned this together. You've trapped me."
-EMMA: "No, Ryan. Your own lies trapped you."
+RYAN: "You all planned this together. You trapped me."
+EMMA: "I recorded your call too, Ryan. Your own lies trapped you."
 
 CLIP_101
-Visual: Cinematic close two-shot, Ryan pleading with open hands toward Emma, Emma unmoved with her arms folded. No subtitles, no on-screen text, no watermark, no readable signs/documents.
+Visual: Cinematic close two-shot, Ryan pleading with open hands toward Emma, Emma unmoved with her arms folded. No subtitles, no on-screen text, no watermark, no readable signs or documents.
 REF_IMAGES: EMMA, RYAN
 Dialogue:
 RYAN: "Emma, please. We were happy once. Don't destroy my life."
 EMMA: "You sold my home while I couldn't even open my eyes."
 
 CLIP_102
-Visual: Cinematic medium shot, Ryan gesturing toward the desk drawer where the hidden cash sits, Emma shaking her head slowly. No subtitles, no on-screen text, no watermark, no readable signs/documents.
+Visual: Cinematic medium shot, Ryan gesturing toward the lifted floorboard where the hidden cash sits, Emma shaking her head slowly. No subtitles, no on-screen text, no watermark, no readable signs or documents.
 REF_IMAGES: EMMA, RYAN
 Dialogue:
 RYAN: "Take the cash back, all of it. Just call this off."
 EMMA: "You can't buy your way out of what you did to me."
 
 CLIP_103
-Visual: Cinematic close-up on Emma, calm and final, Robert's steady presence at her shoulder, Ryan blurred in the background. No subtitles, no on-screen text, no watermark, no readable signs/documents.
+Visual: Cinematic close-up on Emma, calm and final, Robert's steady presence at her shoulder, Ryan blurred in the background. No subtitles, no on-screen text, no watermark, no readable signs or documents.
 REF_IMAGES: EMMA, ROBERT, RYAN
 Dialogue:
 EMMA: "This house was never about money. It was my home, and you stole it."
 ROBERT: "And tonight, she takes it back."
 
 CLIP_104
-Visual: Cinematic night shot through the front window, distant flashing lights reflecting on the glass with no faces outside, Emma and Robert turning toward the sound of approaching sirens. No subtitles, no on-screen text, no watermark, no readable signs/documents.
+Visual: Cinematic night shot through the front window, distant flashing lights reflecting on the glass with no faces outside, Emma and Robert turning toward the sound of approaching sirens. No subtitles, no on-screen text, no watermark, no readable signs or documents.
 REF_IMAGES: EMMA, ROBERT
 Dialogue:
-EMMA: "Those are the police. There's nowhere left to run, Ryan."
-ROBERT: "Walk out calmly, son. Don't make this worse."
+EMMA: "That's the police. There's nowhere left to run."
+ROBERT: "Walk out calmly, Ryan. Don't make this worse."
 
 CLIP_105
-Visual: Cinematic wide night shot from inside the hallway, Ryan walking out of the front door alone with his hands raised, seen from behind, Emma and Robert watching from the doorway, no other faces visible. No subtitles, no on-screen text, no watermark, no readable signs/documents.
+Visual: Cinematic wide night shot from inside the hallway, Ryan walking out of the front door alone with his hands raised, seen from behind, Emma and Robert watching from the doorway, no other faces visible. No subtitles, no on-screen text, no watermark, no readable signs or documents.
 REF_IMAGES: EMMA, ROBERT, RYAN
 Dialogue:
 RYAN: "I'm coming out. My hands are up."
 EMMA: "Goodbye, Ryan."
 
 CLIP_106
-Visual: Cinematic shot on the front step at night, Vanessa in her red coat turning away from the street and facing Emma with quiet finality. No subtitles, no on-screen text, no watermark, no readable signs/documents.
+Visual: Cinematic shot on the front step at night, Vanessa in her red coat turning away from the street and facing Emma with quiet finality. No subtitles, no on-screen text, no watermark, no readable signs or documents.
 REF_IMAGES: EMMA, VANESSA
 Dialogue:
 VANESSA: "I'm done with him, Emma. He used us both."
 EMMA: "Then testify, and never let him use you again."
 
 CLIP_107
-Visual: Cinematic morning shot at the kitchen table, Robert explaining gently, Emma listening with a mug in both hands, sunlight returning to the room. No subtitles, no on-screen text, no watermark, no readable signs/documents.
+Visual: Cinematic shot the next morning in the bare kitchen, Robert explaining gently across the small folding table, Emma listening with a mug in both hands, sunlight filling the room. No subtitles, no on-screen text, no watermark, no readable signs or documents.
 REF_IMAGES: EMMA, ROBERT
 Dialogue:
-ROBERT: "A forged power of attorney makes the whole sale void, Emma."
-EMMA: "So legally, he never had the right to sell my house at all."
+ROBERT: "If the power of attorney was forged, the sale can be undone."
+EMMA: "So he never had the right to sell my house at all."
 
 CLIP_108
-Visual: Cinematic close two-shot, Robert placing a plain folder in front of Emma, Emma touching it with disbelief and relief. No subtitles, no on-screen text, no watermark, no readable signs/documents.
+Visual: Cinematic close two-shot weeks later, Robert placing a plain closed folder in front of Emma in the kitchen, now with a simple wooden table and chairs, Emma touching it with disbelief and relief. No subtitles, no on-screen text, no watermark, no readable signs or documents.
 REF_IMAGES: EMMA, ROBERT
 Dialogue:
 ROBERT: "The trust is transferring the house back to you, where it belongs."
 EMMA: "It's mine again. Really mine."
 
 CLIP_109
-Visual: Cinematic shot of Emma and Robert standing at the front gate in daylight, looking down the quiet street, a sense of closure between them. No subtitles, no on-screen text, no watermark, no readable signs/documents.
+Visual: Cinematic shot of Emma and Robert standing at the front gate in daylight, looking down the quiet street, a sense of closure between them. No subtitles, no on-screen text, no watermark, no readable signs or documents.
 REF_IMAGES: EMMA, ROBERT
 Dialogue:
-EMMA: "Ryan was arrested last night. Vanessa kept her word and testified."
-ROBERT: "The frozen money goes back where the court decides. You're free of him."
+EMMA: "Ryan pleaded guilty. Vanessa kept her word and testified."
+ROBERT: "The court will handle the money. You're free of him."
 
 CLIP_110
-Visual: Cinematic close-up of Emma changing the front door lock with Robert holding the toolbox, a small hopeful smile on her face. No subtitles, no on-screen text, no watermark, no readable signs/documents.
+Visual: Cinematic close-up of Emma changing the front door lock with Robert holding the toolbox, a small hopeful smile on her face. No subtitles, no on-screen text, no watermark, no readable signs or documents.
 REF_IMAGES: EMMA, ROBERT
 Dialogue:
 EMMA: "The divorce is filed. New locks, new keys, new life."
 ROBERT: "And this time, nobody gets in without your permission."
 
 CLIP_111
-Visual: Cinematic warm wide shot of Emma and Robert painting the front porch together on a bright morning, both in work clothes, laughing softly. No subtitles, no on-screen text, no watermark, no readable signs/documents.
+Visual: Cinematic warm wide shot of Emma and Robert painting the front porch together on a bright morning, both in work clothes, laughing softly. No subtitles, no on-screen text, no watermark, no readable signs or documents.
 REF_IMAGES: EMMA, ROBERT
 Dialogue:
 ROBERT: "You always did paint outside the lines, Emmie."
 EMMA: "And you always pretended not to notice."
 
 CLIP_112
-Visual: Cinematic kitchen shot, Robert fixing a dripping tap while Emma hands him tools, an easy father-daughter rhythm returning. No subtitles, no on-screen text, no watermark, no readable signs/documents.
+Visual: Cinematic kitchen shot, Robert fixing a dripping faucet while Emma hands him tools, an easy father-daughter rhythm returning. No subtitles, no on-screen text, no watermark, no readable signs or documents.
 REF_IMAGES: EMMA, ROBERT
 Dialogue:
 EMMA: "I used to imagine you fixing things around this house."
-ROBERT: "I'm here now. One tap, one day at a time."
+ROBERT: "I'm here now. One faucet, one day at a time."
 
 CLIP_113
-Visual: Cinematic quiet shot on the porch steps at dusk, Emma and Robert sitting side by side with tea, grief softening into understanding. No subtitles, no on-screen text, no watermark, no readable signs/documents.
+Visual: Cinematic quiet shot on the porch steps at dusk, Emma and Robert sitting side by side with tea, grief softening into understanding. No subtitles, no on-screen text, no watermark, no readable signs or documents.
 REF_IMAGES: EMMA, ROBERT
 Dialogue:
-EMMA: "I still miss Mum, even after the lie she told me."
-ROBERT: "You can love her and be angry at her. Both can be true."
+EMMA: "I still miss Mom, even after the lie she told me."
+ROBERT: "You can love her and be angry. Both can be true."
 
 CLIP_114
-Visual: Cinematic close shot indoors, Robert handing Emma the full bundle of his letters tied with string, Emma receiving them with both hands. No subtitles, no on-screen text, no watermark, no readable signs/documents.
+Visual: Cinematic close shot indoors, Robert handing Emma a second bundle of old returned letters tied with string, Emma receiving them with both hands. No subtitles, no on-screen text, no watermark, no readable signs or documents.
 REF_IMAGES: EMMA, ROBERT
 Dialogue:
-ROBERT: "Every letter I ever wrote you. They're yours now, all of them."
-EMMA: "Ten years of birthdays I never knew you remembered."
+ROBERT: "Every letter your mother sent back. They're yours now."
+EMMA: "All those birthdays, and you never forgot me."
 
 CLIP_115
-Visual: Cinematic close-up of Emma reading a letter by lamplight, tears of joy on her cheeks, Robert watching from the doorway with a tender smile. No subtitles, no on-screen text, no watermark, no readable signs/documents.
+Visual: Cinematic close-up of Emma reading a letter by lamplight, tears of joy on her cheeks, Robert watching from the doorway with a tender smile. No subtitles, no on-screen text, no watermark, no readable signs or documents.
 REF_IMAGES: EMMA, ROBERT
 Dialogue:
 EMMA: "You signed every one the same way. Love, Dad."
 ROBERT: "Because that's what I was, even from far away."
 
 CLIP_116
-Visual: Cinematic medium shot of Emma taking a wedding photograph down from the living room wall and placing it face-down in a drawer, standing taller afterward. No subtitles, no on-screen text, no watermark, no readable signs/documents.
+Visual: Cinematic medium shot of Emma taking the old wedding photo from the living room mantel and placing it face-down in a drawer, standing taller afterward. No subtitles, no on-screen text, no watermark, no readable signs or documents.
 REF_IMAGES: EMMA
 Dialogue:
 EMMA: "That chapter is closed, Ryan. You don't live here anymore."
 EMMA: "This house is mine, and so is my future."
 
 CLIP_117
-Visual: Cinematic sunny garden shot, Emma planting flowers by the front path, Robert carrying a watering can toward her. No subtitles, no on-screen text, no watermark, no readable signs/documents.
+Visual: Cinematic sunny garden shot, Emma planting flowers by the front path, Robert carrying a watering can toward her. No subtitles, no on-screen text, no watermark, no readable signs or documents.
 REF_IMAGES: EMMA, ROBERT
 Dialogue:
 ROBERT: "The garden looks alive again. So do you."
 EMMA: "I woke up from that coma to a nightmare. I'm choosing the dream now."
 
 CLIP_118
-Visual: Cinematic close two-shot in the garden, Emma turning to Robert, emotion catching in her throat, Robert holding his breath. No subtitles, no on-screen text, no watermark, no readable signs/documents.
+Visual: Cinematic close two-shot in the garden, Emma turning to Robert, emotion catching in her throat, Robert holding his breath. No subtitles, no on-screen text, no watermark, no readable signs or documents.
 REF_IMAGES: EMMA, ROBERT
 Dialogue:
 EMMA: "I can't get the lost years back, Dad. But I want the years ahead."
-ROBERT: "Then we'll make every one of them count, Emmie."
+ROBERT: "Then we'll make every one count, Emmie."
 
 CLIP_119
-Visual: Cinematic warm evening shot of Emma and Robert sharing dinner at the kitchen table, the house glowing with lamplight, both smiling through happy tears. No subtitles, no on-screen text, no watermark, no readable signs/documents.
+Visual: Cinematic warm evening shot of Emma and Robert sharing dinner at the kitchen table, the house glowing with lamplight, both smiling through happy tears. No subtitles, no on-screen text, no watermark, no readable signs or documents.
 REF_IMAGES: EMMA, ROBERT
 Dialogue:
 ROBERT: "To home, Emma. The one nobody could ever truly take from you."
 EMMA: "To home, Dad. And to the father who knocked on my door."
 
 CLIP_120
-Visual: Cinematic final wide shot at golden hour, Emma and Robert standing together on the porch of her house, Emma looking toward camera with peaceful strength, Robert's hand resting gently on her shoulder. No subtitles, no on-screen text, no watermark, no readable signs/documents.
+Visual: Cinematic final wide shot at golden hour, Emma and Robert standing together on the porch of her house, Emma looking toward camera with peaceful strength, Robert's hand resting gently on her shoulder. No subtitles, no on-screen text, no watermark, no readable signs or documents.
 REF_IMAGES: EMMA, ROBERT
 Dialogue:
 ROBERT: "You survived the worst, Emma. Now you get to live."
-EMMA: "Please subscribe and stay with me, because my story of home and family is only beginning."
+EMMA: "If my story stayed with you, please subscribe. More are coming."
