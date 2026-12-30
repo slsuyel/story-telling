@@ -1,0 +1,14 @@
+HARD CHECK — My Husband Sold Our House While I Was in Hospital — Then the Buyer Knocked on My Door
+Clips: 120/120 (batch_1 001-060, batch_2 061-120, sequential, no gaps)
+Dialogue: 240/240, exactly 2/clip, named speakers only
+Narrator: 0
+Speakers: EMMA 124, ROBERT 56, VANESSA 31, RYAN 29 — only 4 cast, no other faces/speakers
+REF_IMAGES: max 3/clip (batch_1 max 2, batch_2 max 3)
+Subscribe: CLIP_040, CLIP_080, CLIP_120 (2nd dialogue line)
+Reveal: buyer = father Robert, once only clips 061-070; batch_1 hints only (familiar voice, "Emmie" nickname — fixed consistent across both batches)
+Money: $420,000 sale throughout, no double-count; forged sale voided, house returns to Emma, Ryan keeps nothing
+Timeline: coma 3 weeks -> discharge -> lock changed -> buyer 6pm -> letters -> reveal -> Vanessa confesses -> Ryan night return -> arrest off-screen -> reconciliation
+Logic: mother lied father died 10 years ago after divorce; Ryan hid Robert's letters; Robert bought via trust/alias to protect Emma; recording + Vanessa confession prove forgery
+Moderation: no graphic violence, arrest implied off-screen, no police faces, no readable documents/text/subtitles/watermark in visuals
+Retention: hook coma/missing husband, lock changed, Vanessa answers phone, familiar buyer, nickname slip, hidden letters cliffhanger 060, father reveal 061-070, recording, confession, night confrontation, climax 101-110, emotional resolution
+Verdict: counts + logic checked, ready for portraits/generation on user's word

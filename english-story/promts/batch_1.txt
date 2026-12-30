@@ -1,0 +1,419 @@
+CLIP_001
+Visual: Cinematic close-up in a dim hospital room at dawn, Emma in a hospital gown slowly opens her eyes, confused and frightened, an empty chair beside her bed. No subtitles, no on-screen text, no watermark, no readable signs or documents.
+REF_IMAGES: EMMA
+Dialogue:
+EMMA: "Where am I? Ryan? Ryan, are you here?"
+EMMA: "Three weeks? No... that can't be right."
+
+CLIP_002
+Visual: Emma sits up weakly in her hospital bed, clutching a dead phone with a black screen, tears forming as she looks toward the empty doorway. No subtitles, no on-screen text, no watermark, no readable signs or documents.
+REF_IMAGES: EMMA
+Dialogue:
+EMMA: "My phone is dead. Please, someone call my husband."
+EMMA: "He must be terrified. He'll come as soon as he hears I'm awake."
+
+CLIP_003
+Visual: Slow push-in on Emma's trembling hands gripping the hospital blanket as she stares blankly ahead, trying to remember the crash. No subtitles, no on-screen text, no watermark, no readable signs or documents.
+REF_IMAGES: EMMA
+Dialogue:
+EMMA: "A car crash? I remember headlights, then nothing."
+EMMA: "Three weeks unconscious... and Ryan isn't here?"
+
+CLIP_004
+Visual: Emma turns her head sharply toward an offscreen voice, shock crossing her face, the empty visitor chair in soft focus beside her. No subtitles, no on-screen text, no watermark, no readable signs or documents.
+REF_IMAGES: EMMA
+Dialogue:
+EMMA: "Only once? In three weeks, my husband came only once?"
+EMMA: "No, there has to be a mistake. Ryan would never leave me alone."
+
+CLIP_005
+Visual: Emma holds blurred, unreadable discharge papers with shaking hands, her expression shifting from confusion to disbelief. No subtitles, no on-screen text, no watermark, no readable signs or documents.
+REF_IMAGES: EMMA
+Dialogue:
+EMMA: "Who signed my discharge papers? I was still asleep."
+EMMA: "Ryan signed them yesterday? Then why didn't he wait for me?"
+
+CLIP_006
+Visual: Emma presses a borrowed phone to her ear in the hospital room, hopeful at first, then her smile fades as she hears voicemail. No subtitles, no on-screen text, no watermark, no readable signs or documents.
+REF_IMAGES: EMMA
+Dialogue:
+RYAN: "You've reached Ryan. Leave a message."
+EMMA: "Ryan, it's me. I'm awake. Please call me back right now."
+
+CLIP_007
+Visual: Tight close-up of Emma redialing again and again, her breathing quickening, daylight harsh against her pale face. No subtitles, no on-screen text, no watermark, no readable signs or documents.
+REF_IMAGES: EMMA
+Dialogue:
+EMMA: "Pick up, Ryan. Please, just pick up."
+RYAN: "You've reached Ryan. Leave a message."
+
+CLIP_008
+Visual: Emma searches a small hospital belongings bag on her bed, finding her house key but no wedding ring, her hand freezing in midair. No subtitles, no on-screen text, no watermark, no readable signs or documents.
+REF_IMAGES: EMMA
+Dialogue:
+EMMA: "These aren't my clothes. Where is my wedding ring?"
+EMMA: "My bag, my keys... at least my house key is still here."
+
+CLIP_009
+Visual: Emma, now in a grey coat over plain clothes, walks unsteadily down a hospital corridor toward bright exit light, alone and determined. No subtitles, no on-screen text, no watermark, no readable signs or documents.
+REF_IMAGES: EMMA
+Dialogue:
+EMMA: "I don't need anyone to drive me. I just need to go home."
+EMMA: "Ryan is probably at home, waiting to surprise me."
+
+CLIP_010
+Visual: Emma sits alone in the back of a moving car, watching familiar suburban streets pass, clutching her house key tightly. No subtitles, no on-screen text, no watermark, no readable signs or documents.
+REF_IMAGES: EMMA
+Dialogue:
+EMMA: "Our street looks the same. Why does my chest feel so tight?"
+EMMA: "Ryan, please be standing at that door."
+
+CLIP_011
+Visual: Emma stands on the porch of a quiet suburban house in her grey coat, knocking urgently, then trying her key in a new lock. No subtitles, no on-screen text, no watermark, no readable signs or documents.
+REF_IMAGES: EMMA
+Dialogue:
+EMMA: "Ryan? I'm home! Open the door!"
+EMMA: "Why isn't my key turning?"
+
+CLIP_012
+Visual: Extreme close-up of Emma's key failing in the changed lock, then her stunned face as she steps back from her own front door. No subtitles, no on-screen text, no watermark, no readable signs or documents.
+REF_IMAGES: EMMA
+Dialogue:
+EMMA: "This is my key. I've used it a thousand times."
+EMMA: "Someone changed the lock while I was in hospital."
+
+CLIP_013
+Visual: Emma turns toward an offscreen neighbor's voice from beyond a hedge, her face draining of color, no other person visible. No subtitles, no on-screen text, no watermark, no readable signs or documents.
+REF_IMAGES: EMMA
+Dialogue:
+EMMA: "Sold? What do you mean, our house was sold?"
+EMMA: "I was in a coma. Nobody could sell my home without me."
+
+CLIP_014
+Visual: Emma walks slowly around the empty driveway, staring at the vacant space where a car should be, wind pulling at her grey coat. No subtitles, no on-screen text, no watermark, no readable signs or documents.
+REF_IMAGES: EMMA
+Dialogue:
+EMMA: "Ryan's car is gone. His tools, his jacket... everything."
+EMMA: "He didn't just sell the house. He left."
+
+CLIP_015
+Visual: Emma kneels on the porch and pulls a folded note from under the door, holding it close as she reads, the paper blurred and unreadable to camera. No subtitles, no on-screen text, no watermark, no readable signs or documents.
+REF_IMAGES: EMMA
+Dialogue:
+EMMA: "There's a note under the door."
+EMMA: "'I will come at six this evening. Please wait for me.' Who wrote this?"
+
+CLIP_016
+Visual: Emma stands on the porch with her phone to her ear, relief turning to shock as a woman's voice answers. No subtitles, no on-screen text, no watermark, no readable signs or documents.
+REF_IMAGES: EMMA
+Dialogue:
+VANESSA: "Ryan can't come to the phone right now."
+EMMA: "Vanessa? Why do you have my husband's phone?"
+
+CLIP_017
+Visual: Intercut-feel single shot of Vanessa in a red coat in an elegant office, smiling coldly into Ryan's phone, Emma not visible. No subtitles, no on-screen text, no watermark, no readable signs or documents.
+REF_IMAGES: VANESSA
+Dialogue:
+VANESSA: "Emma, you're awake. Ryan thought you'd sleep much longer."
+EMMA: "Where is he? What did you do to our house?"
+
+CLIP_018
+Visual: Emma grips the porch railing to steady herself, phone pressed hard to her ear, disbelief and anger rising. No subtitles, no on-screen text, no watermark, no readable signs or documents.
+REF_IMAGES: EMMA
+Dialogue:
+VANESSA: "Our house? Sweetheart, the sale closed last week."
+EMMA: "I never signed anything. I was unconscious!"
+
+CLIP_019
+Visual: Vanessa leans back in her office chair in her red coat, calm and taunting, twirling a pen while she speaks. No subtitles, no on-screen text, no watermark, no readable signs or documents.
+REF_IMAGES: VANESSA
+Dialogue:
+VANESSA: "Ryan handled everything. That's what a husband is for."
+EMMA: "You were our real-estate agent. You knew I was in hospital."
+
+CLIP_020
+Visual: Emma stands alone before her locked front door, tears held back, jaw set with new resolve as the call ends. No subtitles, no on-screen text, no watermark, no readable signs or documents.
+REF_IMAGES: EMMA
+Dialogue:
+VANESSA: "Don't make this ugly, Emma. Just find somewhere else to live."
+EMMA: "You stole my home, and you think I'll walk away quietly?"
+
+CLIP_021
+Visual: Warm flashback in a cozy kitchen weeks earlier, Ryan slides a stack of blurred, unreadable papers toward a smiling Emma at the table. No subtitles, no on-screen text, no watermark, no readable signs or documents.
+REF_IMAGES: EMMA, RYAN
+Dialogue:
+RYAN: "Just sign the insurance papers, Emma. It's only routine."
+EMMA: "Why are there so many pages about the house?"
+
+CLIP_022
+Visual: Flashback close two-shot, Ryan squeezes Emma's hand reassuringly while avoiding her eyes, the papers between them. No subtitles, no on-screen text, no watermark, no readable signs or documents.
+REF_IMAGES: EMMA, RYAN
+Dialogue:
+RYAN: "If anything happens to us, I need authority to act fast."
+EMMA: "Nothing is going to happen to us, Ryan."
+
+CLIP_023
+Visual: Flashback in the bright living room, Vanessa in her red coat gestures around the furnished home while Emma shakes her head firmly. No subtitles, no on-screen text, no watermark, no readable signs or documents.
+REF_IMAGES: EMMA, VANESSA
+Dialogue:
+VANESSA: "Your home could sell for four hundred and twenty thousand."
+EMMA: "We're not selling. This is where we planned to grow old."
+
+CLIP_024
+Visual: Flashback near the front window, Ryan speaks quietly to Vanessa while Emma is out of frame, both glancing toward the street. No subtitles, no on-screen text, no watermark, no readable signs or documents.
+REF_IMAGES: RYAN, VANESSA
+Dialogue:
+RYAN: "How fast could we sell if we had to?"
+VANESSA: "For the right buyer, Ryan, very fast."
+
+CLIP_025
+Visual: Present day, rain begins to fall as Emma sits on her own porch steps in her grey coat, memory dawning painfully on her face. No subtitles, no on-screen text, no watermark, no readable signs or documents.
+REF_IMAGES: EMMA
+Dialogue:
+EMMA: "He asked about the value two days before my crash."
+EMMA: "Was he planning this while I was lying beside him?"
+
+CLIP_026
+Visual: Emma waits under the narrow porch roof as rain pours beyond it, watching the darkening street, the folded note in her hand. No subtitles, no on-screen text, no watermark, no readable signs or documents.
+REF_IMAGES: EMMA
+Dialogue:
+EMMA: "Six o'clock. Whoever bought my house is coming at six."
+EMMA: "I won't beg. I just need the truth."
+
+CLIP_027
+Visual: A dark car pulls up in the rain at dusk, an older man with a silver beard and dark coat steps out, his face partly shadowed by the porch light. No subtitles, no on-screen text, no watermark, no readable signs or documents.
+REF_IMAGES: EMMA, ROBERT
+Dialogue:
+EMMA: "Are you the buyer?"
+ROBERT: "Yes. And you must be Emma."
+
+CLIP_028
+Visual: Rainy two-shot on the porch, Emma studies Robert's shadowed face with unsettled recognition as he speaks gently. No subtitles, no on-screen text, no watermark, no readable signs or documents.
+REF_IMAGES: EMMA, ROBERT
+Dialogue:
+EMMA: "Your voice... have we met before?"
+ROBERT: "A long time ago, perhaps. Come inside out of the rain."
+
+CLIP_029
+Visual: Robert unlocks the front door with a new key and holds it open for Emma, who hesitates on the threshold of her own home. No subtitles, no on-screen text, no watermark, no readable signs or documents.
+REF_IMAGES: EMMA, ROBERT
+Dialogue:
+EMMA: "You changed my locks."
+ROBERT: "To keep Ryan out, Emma. Not to keep you out."
+
+CLIP_030
+Visual: Inside the dim entryway, Robert stands respectfully back while Emma steps in, overwhelmed, rain audible outside. No subtitles, no on-screen text, no watermark, no readable signs or documents.
+REF_IMAGES: EMMA, ROBERT
+Dialogue:
+ROBERT: "This house is yours to stay in for as long as you need."
+EMMA: "Why would a stranger buy a house and give it back to me?"
+
+CLIP_031
+Visual: Emma walks slowly through the empty living room, bare floors and pale rectangles where furniture once stood, Robert watching quietly. No subtitles, no on-screen text, no watermark, no readable signs or documents.
+REF_IMAGES: EMMA, ROBERT
+Dialogue:
+EMMA: "Our furniture is gone. Even the curtains."
+ROBERT: "Ryan emptied it the day after the sale."
+
+CLIP_032
+Visual: Emma picks up a left-behind wedding photo from the bare mantel, her thumb covering Ryan's face as she fights tears. No subtitles, no on-screen text, no watermark, no readable signs or documents.
+REF_IMAGES: EMMA, ROBERT
+Dialogue:
+EMMA: "He left our wedding photo behind."
+ROBERT: "Some men leave the truth where it hurts most."
+
+CLIP_033
+Visual: Emma and Robert face each other across the empty room in soft lamplight, cautious trust beginning to form. No subtitles, no on-screen text, no watermark, no readable signs or documents.
+REF_IMAGES: EMMA, ROBERT
+Dialogue:
+EMMA: "What should I call you?"
+ROBERT: "Mr. Hale will do for now."
+
+CLIP_034
+Visual: Robert glances toward the hallway leading to the small bedroom, Emma's expression sharpening with suspicion. No subtitles, no on-screen text, no watermark, no readable signs or documents.
+REF_IMAGES: EMMA, ROBERT
+Dialogue:
+ROBERT: "Was the small bedroom always painted yellow?"
+EMMA: "How did you know that? We repainted it years ago."
+
+CLIP_035
+Visual: In the empty kitchen, Robert looks at a bare shelf where a teapot once sat, Emma watching him closely. No subtitles, no on-screen text, no watermark, no readable signs or documents.
+REF_IMAGES: EMMA, ROBERT
+Dialogue:
+ROBERT: "Did you still keep your mother's blue teapot in the kitchen?"
+EMMA: "I never told the agent about that teapot."
+
+CLIP_036
+Visual: Robert studies Emma's face with quiet grief in the lamplight, Emma unsettled by the tenderness in his expression. No subtitles, no on-screen text, no watermark, no readable signs or documents.
+REF_IMAGES: EMMA, ROBERT
+Dialogue:
+ROBERT: "You have your mother's eyes."
+EMMA: "You knew my mother?"
+
+CLIP_037
+Visual: Emma steps closer to Robert in the empty living room, demanding answers, while he lowers his gaze. No subtitles, no on-screen text, no watermark, no readable signs or documents.
+REF_IMAGES: EMMA, ROBERT
+Dialogue:
+ROBERT: "I knew this family once, a very long time ago."
+EMMA: "Then why hide behind a trust? Why hide your name?"
+
+CLIP_038
+Visual: Robert turns toward the rain-streaked window, his silver beard catching the light, Emma waiting behind him. No subtitles, no on-screen text, no watermark, no readable signs or documents.
+REF_IMAGES: EMMA, ROBERT
+Dialogue:
+ROBERT: "Because Ryan would have run if he knew who was watching."
+EMMA: "Watching him do what?"
+
+CLIP_039
+Visual: Intimate close two-shot, Robert speaks softly without thinking, and Emma freezes at the childhood nickname. No subtitles, no on-screen text, no watermark, no readable signs or documents.
+REF_IMAGES: EMMA, ROBERT
+Dialogue:
+ROBERT: "You don't have to be brave tonight, Emmie."
+EMMA: "What did you just call me?"
+
+CLIP_040
+Visual: Emma stares at Robert with tears in her eyes in the quiet empty house, her voice breaking as she speaks to him. No subtitles, no on-screen text, no watermark, no readable signs or documents.
+REF_IMAGES: EMMA, ROBERT
+Dialogue:
+EMMA: "Nobody has called me Emmie since I was a child."
+EMMA: "Please, if anyone is listening to my story, subscribe and stay with me."
+
+CLIP_041
+Visual: Emma's phone rings in the empty living room, she answers with shaking hands while Robert listens nearby in silence. No subtitles, no on-screen text, no watermark, no readable signs or documents.
+REF_IMAGES: EMMA, ROBERT
+Dialogue:
+RYAN: "Emma, stop causing trouble at the house."
+EMMA: "Trouble? You sold our home while I was in a coma."
+
+CLIP_042
+Visual: Emma paces the bare floor with the phone to her ear, anger replacing shock, Robert watching with concern. No subtitles, no on-screen text, no watermark, no readable signs or documents.
+REF_IMAGES: EMMA, ROBERT
+Dialogue:
+RYAN: "I sold it to pay your hospital bills. I had no choice."
+EMMA: "Four hundred and twenty thousand dollars for bills you never showed me?"
+
+CLIP_043
+Visual: Emma stops pacing and grips the phone tighter, glancing at Robert as Ryan's voice grows tense. No subtitles, no on-screen text, no watermark, no readable signs or documents.
+REF_IMAGES: EMMA, ROBERT
+Dialogue:
+RYAN: "The buyer owns it now. You need to leave tonight."
+EMMA: "The buyer told me I can stay. Why are you so afraid of him?"
+
+CLIP_044
+Visual: Emma's eyes widen as she hears Vanessa's voice in the background of the call, Robert stepping closer to listen. No subtitles, no on-screen text, no watermark, no readable signs or documents.
+REF_IMAGES: EMMA, ROBERT
+Dialogue:
+VANESSA: "Ryan, hang up. She's trying to trap you."
+EMMA: "Vanessa is with you. So this was never about hospital bills."
+
+CLIP_045
+Visual: Emma stands tall in the center of her empty living room, speaking into the phone with quiet strength. No subtitles, no on-screen text, no watermark, no readable signs or documents.
+REF_IMAGES: EMMA, ROBERT
+Dialogue:
+RYAN: "If you fight this sale, you'll lose everything."
+EMMA: "I already lost my husband. I'm not losing my home too."
+
+CLIP_046
+Visual: Emma quietly taps her phone screen to record, keeping her voice calm while Robert nods encouragement. No subtitles, no on-screen text, no watermark, no readable signs or documents.
+REF_IMAGES: EMMA, ROBERT
+Dialogue:
+EMMA: "Say it again, Ryan. Say how you sold the house."
+RYAN: "I signed what needed signing. That's all you need to know."
+
+CLIP_047
+Visual: Close-up of Emma's face as realization hits, the phone still at her ear, tears spilling over. No subtitles, no on-screen text, no watermark, no readable signs or documents.
+REF_IMAGES: EMMA, ROBERT
+Dialogue:
+EMMA: "You signed for me?"
+RYAN: "I did what a husband had to do."
+
+CLIP_048
+Visual: The call ends and Emma lowers the phone, turning to Robert, who speaks with grave certainty. No subtitles, no on-screen text, no watermark, no readable signs or documents.
+REF_IMAGES: EMMA, ROBERT
+Dialogue:
+ROBERT: "He forged your signature, Emma."
+EMMA: "How can you be certain?"
+
+CLIP_049
+Visual: Robert holds up his own phone without showing its screen, Emma staring at it as hope and fear collide. No subtitles, no on-screen text, no watermark, no readable signs or documents.
+REF_IMAGES: EMMA, ROBERT
+Dialogue:
+ROBERT: "Because I have a recording of Ryan admitting it."
+EMMA: "Then why haven't you taken it to the police?"
+
+CLIP_050
+Visual: Emma and Robert stand close in the dim room, her searching his face for the truth he is still withholding. No subtitles, no on-screen text, no watermark, no readable signs or documents.
+REF_IMAGES: EMMA, ROBERT
+Dialogue:
+ROBERT: "I will, when the moment will protect you, not endanger you."
+EMMA: "You know too much about my life to be a stranger, Mr. Hale."
+
+CLIP_051
+Visual: Emma in her grey coat confronts Vanessa in her red coat inside a sleek real-estate office, both standing, tension high. No subtitles, no on-screen text, no watermark, no readable signs or documents.
+REF_IMAGES: EMMA, VANESSA
+Dialogue:
+EMMA: "You listed my house while I was unconscious."
+VANESSA: "Ryan brought me signed papers. I did my job."
+
+CLIP_052
+Visual: Emma steps closer to Vanessa's desk, refusing to be dismissed, Vanessa's confident smile faltering. No subtitles, no on-screen text, no watermark, no readable signs or documents.
+REF_IMAGES: EMMA, VANESSA
+Dialogue:
+EMMA: "You knew my signature wasn't mine."
+VANESSA: "I knew Ryan wanted a fast sale. That's not a crime."
+
+CLIP_053
+Visual: Vanessa turns away toward the office window, speaking too quickly, Emma catching the slip instantly. No subtitles, no on-screen text, no watermark, no readable signs or documents.
+REF_IMAGES: EMMA, VANESSA
+Dialogue:
+VANESSA: "The buyer paid cash so fast Ryan panicked and took it."
+EMMA: "Panicked? Why would Ryan panic if the sale was legal?"
+
+CLIP_054
+Visual: Vanessa folds her arms defensively in her red coat while Emma presses her, the office suddenly feeling very small. No subtitles, no on-screen text, no watermark, no readable signs or documents.
+REF_IMAGES: EMMA, VANESSA
+Dialogue:
+VANESSA: "He thought the buyer knew something. He wanted us gone that night."
+EMMA: "Us. So you were leaving with him."
+
+CLIP_055
+Visual: Emma holds Vanessa's gaze without flinching, calm and devastating, as Vanessa looks away first. No subtitles, no on-screen text, no watermark, no readable signs or documents.
+REF_IMAGES: EMMA, VANESSA
+Dialogue:
+VANESSA: "Ryan promised me a new life. You were never supposed to wake up so soon."
+EMMA: "Thank you for finally telling the truth, Vanessa."
+
+CLIP_056
+Visual: Back in the empty house, Emma kneels before Ryan's abandoned desk and pulls open a stuck drawer, Robert standing behind her. No subtitles, no on-screen text, no watermark, no readable signs or documents.
+REF_IMAGES: EMMA, ROBERT
+Dialogue:
+EMMA: "Ryan left his desk. Maybe he left answers too."
+ROBERT: "Search it. You deserve every answer he hid."
+
+CLIP_057
+Visual: Emma lifts a thick bundle of old envelopes from the drawer, the paper blurred and unreadable to camera, her hands trembling. No subtitles, no on-screen text, no watermark, no readable signs or documents.
+REF_IMAGES: EMMA, ROBERT
+Dialogue:
+EMMA: "These letters are addressed to me. Dozens of them."
+ROBERT: "Read the dates, Emma."
+
+CLIP_058
+Visual: Emma sits on the bare floor surrounded by opened envelopes, reading aloud with growing horror, letters unreadable to camera. No subtitles, no on-screen text, no watermark, no readable signs or documents.
+REF_IMAGES: EMMA, ROBERT
+Dialogue:
+EMMA: "'March 2019.' 'June 2021.' 'December last year.'"
+EMMA: "Someone wrote to me for years, and Ryan hid every letter."
+
+CLIP_059
+Visual: Emma traces the handwriting on an envelope with her fingertip, recognition dawning, then looks up at Robert. No subtitles, no on-screen text, no watermark, no readable signs or documents.
+REF_IMAGES: EMMA, ROBERT
+Dialogue:
+EMMA: "The handwriting... I know this handwriting."
+ROBERT: "Yes, Emma. I think you do."
+
+CLIP_060
+Visual: Emma rises slowly from the floor clutching the letters, facing Robert in the quiet empty house as the light dims around them, ending on her stunned face. No subtitles, no on-screen text, no watermark, no readable signs or documents.
+REF_IMAGES: EMMA, ROBERT
+Dialogue:
+EMMA: "Mr. Hale, who are you really?"
+ROBERT: "Emma, there's something about your father you need to hear."
