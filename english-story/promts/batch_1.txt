@@ -1,419 +1,239 @@
 CLIP_001
-Visual: Extreme close-up of a house key failing to turn in a shiny new lock, then Emma's stunned face on the porch of a quiet suburban house, grey coat, overcast afternoon light. No subtitles, no on-screen text, no watermark, no readable signs or documents.
-REF_IMAGES: EMMA
-Dialogue:
-EMMA: "This is my key. I've used it a thousand times."
-EMMA: "Why won't my own front door open?"
+REF: CHAR_01_LILY, CHAR_02_NOAH
+PROMPT: Cinematic 16:9, photorealistic, New Year party hall, clock 11:45 PM, Lily holds two glasses. LILY: "Noah, everyone is waiting for the countdown." NOAH: "Give me one minute, Lily." Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
 
 CLIP_002
-Visual: Emma, in her grey coat on the porch, turns toward an offscreen neighbor's voice from beyond a hedge, her face draining of color, no other person visible. Neighbor's voice is heard only from offscreen, Neighbor is not visible, and nobody on screen moves their lips during that line. No subtitles, no on-screen text, no watermark, no readable signs or documents.
-REF_IMAGES: EMMA
-Dialogue:
-NEIGHBOR: "Emma? Honey, your husband sold that house."
-EMMA: "Sold? That's impossible. I was in a coma."
+REF: CHAR_02_NOAH, CHAR_03_CHLOE
+PROMPT: Cinematic 16:9, photorealistic, Noah checks phone near window. CHLOE (phone): "I am outside. Come and get me." NOAH: "Stay there. I am coming." Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
 
 CLIP_003
-Visual: Slow push-in on Emma standing alone on the porch in her grey coat, one hand flat against the locked front door, wind moving her hair. No subtitles, no on-screen text, no watermark, no readable signs or documents.
-REF_IMAGES: EMMA
-Dialogue:
-EMMA: "I closed my eyes with a husband and a home."
-EMMA: "When I opened them, both were gone."
+REF: CHAR_01_LILY, CHAR_04_ROSE
+PROMPT: Cinematic 16:9, photorealistic, Rose watches Noah leave. ROSE: "Where is he going now?" LILY: "He said one minute, Mom." Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
 
 CLIP_004
-Visual: Flashback, one week earlier. Close-up in a dim hospital room at dawn, Emma in a hospital gown slowly opens her eyes, confused, an empty chair beside her bed, no other person visible. Nurse's voice is heard only from offscreen, Nurse is not visible, and nobody on screen moves their lips during that line. No subtitles, no on-screen text, no watermark, no readable signs or documents.
-REF_IMAGES: EMMA
-Dialogue:
-EMMA: "Where am I? Ryan? Ryan, are you here?"
-NURSE: "Easy, Emma. You've been in a coma for three weeks."
+REF: CHAR_02_NOAH, CHAR_03_CHLOE
+PROMPT: Cinematic 16:9, photorealistic, Chloe enters in red dress. NOAH: "You look beautiful tonight." CHLOE: "Then stop hiding me." Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
 
 CLIP_005
-Visual: Flashback. Emma sits up weakly in her hospital bed, clutching a dead phone with a black screen, looking hopefully toward the empty doorway. No subtitles, no on-screen text, no watermark, no readable signs or documents.
-REF_IMAGES: EMMA
-Dialogue:
-EMMA: "Three weeks? My husband must be terrified."
-EMMA: "Please, someone call Ryan. Tell him I'm awake."
+REF: CHAR_01_LILY, CHAR_02_NOAH
+PROMPT: Cinematic 16:9, photorealistic, Guests stare. LILY: "Noah, who is she?" NOAH: "A coworker. Do not make a scene." Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
 
 CLIP_006
-Visual: Flashback. Emma turns her head sharply toward an offscreen voice in the hospital room, shock crossing her face, the empty visitor chair in soft focus, no other person visible. Nurse's voice is heard only from offscreen, Nurse is not visible, and nobody on screen moves their lips during that line. No subtitles, no on-screen text, no watermark, no readable signs or documents.
-REF_IMAGES: EMMA
-Dialogue:
-NURSE: "He only visited once, Emma. I'm sorry."
-EMMA: "Once? No. Ryan would never leave me alone."
+REF: CHAR_01_LILY, CHAR_03_CHLOE
+PROMPT: Cinematic 16:9, photorealistic, Chloe smiles at Lily. CHLOE: "Happy New Year, Lily." LILY: "How do you know my name?" Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
 
 CLIP_007
-Visual: Flashback. Emma presses a borrowed phone to her ear in the hospital room, hopeful at first, then her smile fades as she hears voicemail. Ryan's voice is heard only through the phone speaker, Ryan is not visible, and nobody on screen moves their lips during that line. No subtitles, no on-screen text, no watermark, no readable signs or documents.
-REF_IMAGES: EMMA
-Dialogue:
-RYAN: "You've reached Ryan. Leave a message."
-EMMA: "Ryan, it's me. I'm awake. Please call me back."
+REF: CHAR_02_NOAH, CHAR_03_CHLOE
+PROMPT: Cinematic 16:9, photorealistic, Noah pulls Chloe aside. NOAH: "I told you to wait outside." CHLOE: "You promised tonight would change." Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
 
 CLIP_008
-Visual: Flashback, the day she leaves. Emma, dressed in plain clothes, searches a small belongings bag on her hospital bed, finds her house key but no wedding ring, her hand freezing in midair. No subtitles, no on-screen text, no watermark, no readable signs or documents.
-REF_IMAGES: EMMA
-Dialogue:
-EMMA: "A week awake, and he still hasn't called."
-EMMA: "My wedding ring is gone. At least I have my house key."
+REF: CHAR_02_NOAH, CHAR_04_ROSE
+PROMPT: Cinematic 16:9, photorealistic, Rose steps closer. ROSE: "What promise, Noah?" NOAH: "This is not your business, Rose." Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
 
 CLIP_009
-Visual: Flashback. Emma in a grey coat over plain clothes walks slowly down a hospital corridor toward bright exit light, alone and determined. No subtitles, no on-screen text, no watermark, no readable signs or documents.
-REF_IMAGES: EMMA
-Dialogue:
-EMMA: "The doctor says I'm strong enough to go home."
-EMMA: "Ryan will be there. He has to be."
+REF: CHAR_01_LILY, CHAR_02_NOAH
+PROMPT: Cinematic 16:9, photorealistic, Lily trembles. LILY: "Answer my mother." NOAH: "You are embarrassing yourself." Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
 
 CLIP_010
-Visual: Flashback. Emma sits alone in the back of a moving car, watching familiar suburban streets pass, clutching her house key tightly. No subtitles, no on-screen text, no watermark, no readable signs or documents.
-REF_IMAGES: EMMA
-Dialogue:
-EMMA: "Our street looks the same. Why does my chest feel so tight?"
-EMMA: "Ryan, please be standing at that door."
+REF: CHAR_02_NOAH, CHAR_03_CHLOE
+PROMPT: Cinematic 16:9, photorealistic, Clock shows 11:52. CHLOE: "Tell her, Noah." NOAH: "Not here." Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
 
 CLIP_011
-Visual: Back to the present afternoon. Emma on the porch in her grey coat steps back from the locked door and faces toward an offscreen neighbor beyond the hedge, no other person visible. No subtitles, no on-screen text, no watermark, no readable signs or documents.
-REF_IMAGES: EMMA
-Dialogue:
-EMMA: "Someone changed the lock while I was in the hospital."
-EMMA: "And now you're telling me my house was sold?"
+REF: CHAR_01_LILY, CHAR_02_NOAH
+PROMPT: Cinematic 16:9, photorealistic, Flashback kitchen morning. LILY: "I saved every dollar for our house." NOAH: "One hundred eighty thousand. I know." Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
 
 CLIP_012
-Visual: Emma cups her hands against the bare front window in her grey coat, seeing only an empty room inside, her breath fogging the glass, no other person visible. Neighbor's voice is heard only from offscreen, Neighbor is not visible, and nobody on screen moves their lips during that line. No subtitles, no on-screen text, no watermark, no readable signs or documents.
-REF_IMAGES: EMMA
-Dialogue:
-NEIGHBOR: "A moving truck came two weeks ago. I thought you knew."
-EMMA: "Nobody told me anything."
+REF: CHAR_01_LILY, CHAR_02_NOAH
+PROMPT: Cinematic 16:9, photorealistic, Flashback bank papers. NOAH: "Sign here, it is only a tax form." LILY: "Why is your name alone on it?" Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
 
 CLIP_013
-Visual: Close-up of Emma on the porch, her fingertips tracing an old worn mark on the wooden door frame, grief turning into suspicion. No subtitles, no on-screen text, no watermark, no readable signs or documents.
-REF_IMAGES: EMMA
-Dialogue:
-EMMA: "This was my mother's house. She left it to me."
-EMMA: "Nobody could sell it without my signature."
+REF: CHAR_02_NOAH, CHAR_04_ROSE
+PROMPT: Cinematic 16:9, photorealistic, Flashback Rose at door. ROSE: "Do not sign what you cannot read." NOAH: "She trusts me." Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
 
 CLIP_014
-Visual: Emma walks slowly around the empty driveway, staring at the vacant space where a car should be, wind pulling at her grey coat. No subtitles, no on-screen text, no watermark, no readable signs or documents.
-REF_IMAGES: EMMA
-Dialogue:
-EMMA: "Ryan's car is gone. His tools, his jacket... everything."
-EMMA: "He didn't just sell the house. He left."
+REF: CHAR_02_NOAH, CHAR_03_CHLOE
+PROMPT: Cinematic 16:9, photorealistic, Flashback Noah phone in garage. NOAH: "After midnight, the money moves to me." CHLOE (phone): "And Lily?" Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
 
 CLIP_015
-Visual: Emma kneels on the porch and pulls a folded note from under the door, holding it close as she reads, the paper blurred and unreadable to camera. No subtitles, no on-screen text, no watermark, no readable signs or documents.
-REF_IMAGES: EMMA
-Dialogue:
-EMMA: "There's a note under the door."
-EMMA: "'I will come at six this evening. Please wait for me.' Who wrote this?"
+REF: CHAR_02_NOAH, CHAR_03_CHLOE
+PROMPT: Cinematic 16:9, photorealistic, Rose hidden behind door records. NOAH: "Lily gets the divorce papers January first." CHLOE (phone): "Then we leave together." Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
 
 CLIP_016
-Visual: Emma stands on the porch with her phone to her ear, relief turning to shock as a woman's voice answers. Vanessa's voice is heard only through the phone speaker, Vanessa is not visible, and nobody on screen moves their lips during that line. No subtitles, no on-screen text, no watermark, no readable signs or documents.
-REF_IMAGES: EMMA
-Dialogue:
-VANESSA: "Ryan can't come to the phone right now."
-EMMA: "Vanessa? Why do you have my husband's phone?"
+REF: CHAR_01_LILY, CHAR_04_ROSE
+PROMPT: Cinematic 16:9, photorealistic, Present party. ROSE: "Lily, stay beside me." LILY: "Mom, you know something." Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
 
 CLIP_017
-Visual: Intercut-feel single shot of Vanessa in a red coat in an elegant office, smiling coldly into Ryan's phone, Emma not visible. Emma's voice is heard only through the phone speaker, Emma is not visible, and nobody on screen moves their lips during that line. No subtitles, no on-screen text, no watermark, no readable signs or documents.
-REF_IMAGES: VANESSA
-Dialogue:
-VANESSA: "Emma, you're awake. Ryan thought you'd sleep much longer."
-EMMA: "Where is he? What did you do to our house?"
+REF: CHAR_02_NOAH, CHAR_04_ROSE
+PROMPT: Cinematic 16:9, photorealistic, Rose holds phone. ROSE: "I know enough." NOAH: "Put that phone away." Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
 
 CLIP_018
-Visual: Emma grips the porch railing to steady herself, phone pressed hard to her ear, disbelief and anger rising. Vanessa's voice is heard only through the phone speaker, Vanessa is not visible, and nobody on screen moves their lips during that line. No subtitles, no on-screen text, no watermark, no readable signs or documents.
-REF_IMAGES: EMMA
-Dialogue:
-VANESSA: "Your house? Sweetheart, the sale closed two weeks ago."
-EMMA: "I never signed anything. I was unconscious!"
+REF: CHAR_01_LILY, CHAR_03_CHLOE
+PROMPT: Cinematic 16:9, photorealistic, Chloe takes Noah's arm. CHLOE: "Dance with me before midnight." LILY: "Take your hand off my husband." Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
 
 CLIP_019
-Visual: Vanessa leans back in her office chair in her red coat, calm and taunting, twirling a pen while she speaks. Emma's voice is heard only through the phone speaker, Emma is not visible, and nobody on screen moves their lips during that line. No subtitles, no on-screen text, no watermark, no readable signs or documents.
-REF_IMAGES: VANESSA
-Dialogue:
-VANESSA: "Ryan handled everything. That's what a husband is for."
-EMMA: "You were our real estate agent. You knew I was in the hospital."
+REF: CHAR_01_LILY, CHAR_02_NOAH
+PROMPT: Cinematic 16:9, photorealistic, Noah faces Lily. NOAH: "She is not the problem." LILY: "Then say what is." Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
 
 CLIP_020
-Visual: Emma stands alone before her locked front door, tears held back, jaw set with new resolve as the call ends. Vanessa's voice is heard only through the phone speaker, Vanessa is not visible, and nobody on screen moves their lips during that line. No subtitles, no on-screen text, no watermark, no readable signs or documents.
-REF_IMAGES: EMMA
-Dialogue:
-VANESSA: "Don't make this ugly, Emma. Just find somewhere else to live."
-EMMA: "You stole my home, and you think I'll walk away quietly?"
+REF: CHAR_01_LILY, CHAR_03_CHLOE
+PROMPT: Cinematic 16:9, photorealistic, Guests whisper. CHLOE: "He loves me, Lily." LILY: "He married me." Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
 
 CLIP_021
-Visual: Warm flashback in a cozy kitchen weeks earlier, Ryan slides a stack of blurred, unreadable papers toward a smiling Emma at the table. No subtitles, no on-screen text, no watermark, no readable signs or documents.
-REF_IMAGES: EMMA, RYAN
-Dialogue:
-RYAN: "Just sign the insurance papers, Emma. It's only routine."
-EMMA: "Why are there so many pages about the house?"
+REF: CHAR_01_LILY, CHAR_02_NOAH
+PROMPT: Cinematic 16:9, photorealistic, Clock 11:56. NOAH: "This marriage ended months ago." LILY: "You never told me." Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
 
 CLIP_022
-Visual: Flashback close two-shot, Ryan squeezes Emma's hand reassuringly while avoiding her eyes, the papers between them. No subtitles, no on-screen text, no watermark, no readable signs or documents.
-REF_IMAGES: EMMA, RYAN
-Dialogue:
-RYAN: "If anything happens to us, I need authority to act fast."
-EMMA: "Nothing is going to happen to us, Ryan."
+REF: CHAR_02_NOAH, CHAR_04_ROSE
+PROMPT: Cinematic 16:9, photorealistic, Rose calm. ROSE: "He told someone else." NOAH: "Careful, Rose." Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
 
 CLIP_023
-Visual: Flashback in the bright living room, Vanessa in her red coat gestures around the furnished home while Emma shakes her head firmly. No subtitles, no on-screen text, no watermark, no readable signs or documents.
-REF_IMAGES: EMMA, VANESSA
-Dialogue:
-VANESSA: "Your home could sell for four hundred and twenty thousand."
-EMMA: "We're not selling. My mother left me this house."
+REF: CHAR_01_LILY, CHAR_04_ROSE
+PROMPT: Cinematic 16:9, photorealistic, Lily tears. LILY: "Mom, please tell me." ROSE: "At midnight, everyone will hear." Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
 
 CLIP_024
-Visual: Flashback near the front window, Ryan speaks quietly to Vanessa while Emma is out of frame, both glancing toward the street. No subtitles, no on-screen text, no watermark, no readable signs or documents.
-REF_IMAGES: RYAN, VANESSA
-Dialogue:
-RYAN: "How fast could we sell if we had to?"
-VANESSA: "For the right buyer, Ryan, very fast."
+REF: CHAR_03_CHLOE, CHAR_04_ROSE
+PROMPT: Cinematic 16:9, photorealistic, Chloe laughs. CHLOE: "A speech will not save you." ROSE: "No. His own voice will." Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
 
 CLIP_025
-Visual: Present day, rain begins to fall as Emma sits on her own porch steps in her grey coat, memory dawning painfully on her face. No subtitles, no on-screen text, no watermark, no readable signs or documents.
-REF_IMAGES: EMMA
-Dialogue:
-EMMA: "He asked about the value two days before my crash."
-EMMA: "Was he planning this while I was lying beside him?"
+REF: CHAR_02_NOAH, CHAR_04_ROSE
+PROMPT: Cinematic 16:9, photorealistic, Noah reaches for Rose phone. NOAH: "Give me that." ROSE: "Touch me and I press play now." Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
 
 CLIP_026
-Visual: Emma waits under the narrow porch roof as rain pours beyond it, watching the darkening street, the folded note in her hand. No subtitles, no on-screen text, no watermark, no readable signs or documents.
-REF_IMAGES: EMMA
-Dialogue:
-EMMA: "Six o'clock. Whoever bought my house is coming at six."
-EMMA: "I won't beg. I just need the truth."
+REF: CHAR_01_LILY, CHAR_02_NOAH
+PROMPT: Cinematic 16:9, photorealistic, Lily steps between. LILY: "Do not touch my mother." NOAH: "You are choosing her over me?" Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
 
 CLIP_027
-Visual: A dark car pulls up in the rain at dusk, an older man with a silver beard and dark coat steps out, his face partly shadowed by the porch light. No subtitles, no on-screen text, no watermark, no readable signs or documents.
-REF_IMAGES: EMMA, ROBERT
-Dialogue:
-EMMA: "Are you the buyer?"
-ROBERT: "Yes. And you must be Emma."
+REF: CHAR_01_LILY, CHAR_03_CHLOE
+PROMPT: Cinematic 16:9, photorealistic, Lily firm. LILY: "You already chose." CHLOE: "Finally, she understands." Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
 
 CLIP_028
-Visual: Rainy two-shot on the porch, Emma studies Robert's shadowed face with unsettled recognition as he speaks gently. No subtitles, no on-screen text, no watermark, no readable signs or documents.
-REF_IMAGES: EMMA, ROBERT
-Dialogue:
-EMMA: "Your voice... have we met before?"
-ROBERT: "A long time ago, perhaps. Come inside out of the rain."
+REF: CHAR_02_NOAH, CHAR_03_CHLOE
+PROMPT: Cinematic 16:9, photorealistic, Clock 11:58. NOAH: "Chloe, come here." CHLOE: "In front of everyone?" Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
 
 CLIP_029
-Visual: Robert unlocks the front door with a new key and holds it open for Emma, who hesitates on the threshold of her own home. No subtitles, no on-screen text, no watermark, no readable signs or documents.
-REF_IMAGES: EMMA, ROBERT
-Dialogue:
-EMMA: "You changed my locks."
-ROBERT: "To keep Ryan out, Emma. Not to keep you out."
+REF: CHAR_01_LILY, CHAR_02_NOAH
+PROMPT: Cinematic 16:9, photorealistic, Noah smiles. NOAH: "Let them see my new year." LILY: "Noah, do not do this." Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
 
 CLIP_030
-Visual: Inside the dim entryway, Robert stands respectfully back while Emma steps in, overwhelmed, rain audible outside. No subtitles, no on-screen text, no watermark, no readable signs or documents.
-REF_IMAGES: EMMA, ROBERT
-Dialogue:
-ROBERT: "Stay here as long as you need, Emma."
-EMMA: "Why would a stranger buy a house and give it back?"
+REF: CHAR_01_LILY, CHAR_04_ROSE
+PROMPT: Cinematic 16:9, photorealistic, Countdown begins guests. ROSE: "Watch the clock, Lily." LILY: "I cannot watch this." Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
 
 CLIP_031
-Visual: Emma walks slowly through the empty living room, bare floors and pale rectangles where furniture once stood, Robert watching quietly. No subtitles, no on-screen text, no watermark, no readable signs or documents.
-REF_IMAGES: EMMA, ROBERT
-Dialogue:
-EMMA: "Our furniture is gone. Even the curtains."
-ROBERT: "Ryan emptied it the day after the sale."
+REF: CHAR_01_LILY, CHAR_03_CHLOE
+PROMPT: Cinematic 16:9, photorealistic, Clock 11:59, Noah kisses Chloe. LILY: "Noah!" CHLOE: "Happy New Year." Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
 
 CLIP_032
-Visual: Emma picks up a left-behind wedding photo from the bare mantel, her thumb covering Ryan's face as she fights tears. No subtitles, no on-screen text, no watermark, no readable signs or documents.
-REF_IMAGES: EMMA, ROBERT
-Dialogue:
-EMMA: "He left our wedding photo behind."
-ROBERT: "Some men leave the truth where it hurts most."
+REF: CHAR_01_LILY, CHAR_04_ROSE
+PROMPT: Cinematic 16:9, photorealistic, Guests gasp, Lily drops glass. ROSE: "Lily, breathe. Please subscribe and stay for 12:01." LILY: "He kissed her in front of me." Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
 
 CLIP_033
-Visual: Emma and Robert face each other across the empty room in soft lamplight, cautious trust beginning to form. No subtitles, no on-screen text, no watermark, no readable signs or documents.
-REF_IMAGES: EMMA, ROBERT
-Dialogue:
-EMMA: "What should I call you?"
-ROBERT: "Mr. Hale will do for now."
+REF: CHAR_01_LILY, CHAR_02_NOAH
+PROMPT: Cinematic 16:9, photorealistic, Noah holds Chloe. NOAH: "Now everyone knows." LILY: "You wanted to humiliate me." Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
 
 CLIP_034
-Visual: Robert glances toward the hallway leading to the small bedroom, Emma's expression sharpening with suspicion. No subtitles, no on-screen text, no watermark, no readable signs or documents.
-REF_IMAGES: EMMA, ROBERT
-Dialogue:
-ROBERT: "Was the small bedroom always painted yellow?"
-EMMA: "How did you know that? We repainted it years ago."
+REF: CHAR_03_CHLOE, CHAR_04_ROSE
+PROMPT: Cinematic 16:9, photorealistic, Chloe proud. CHLOE: "He chose me before midnight." ROSE: "And after midnight, truth chooses." Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
 
 CLIP_035
-Visual: In the empty kitchen, Emma stands by the bare counter watching Robert closely while he looks away, choosing his words. No subtitles, no on-screen text, no watermark, no readable signs or documents.
-REF_IMAGES: EMMA, ROBERT
-Dialogue:
-EMMA: "How did you even find my house?"
-ROBERT: "An online listing. One photo stopped me cold."
+REF: CHAR_01_LILY, CHAR_02_NOAH
+PROMPT: Cinematic 16:9, photorealistic, Clock strikes 12:00, fireworks. NOAH: "New year, new life." LILY: "You destroyed mine." Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
 
 CLIP_036
-Visual: Robert sets a plain paper bag of food on the bare kitchen counter in front of Emma, who is caught off guard by the small kindness. No subtitles, no on-screen text, no watermark, no readable signs or documents.
-REF_IMAGES: EMMA, ROBERT
-Dialogue:
-ROBERT: "Have you eaten anything today?"
-EMMA: "My own husband never asked me that once."
+REF: CHAR_02_NOAH, CHAR_04_ROSE
+PROMPT: Cinematic 16:9, photorealistic, Rose connects phone to speaker. ROSE: "One minute, Noah." NOAH: "What are you doing?" Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
 
 CLIP_037
-Visual: Emma steps closer to Robert in the empty living room, demanding an answer, while he lowers his gaze. No subtitles, no on-screen text, no watermark, no readable signs or documents.
-REF_IMAGES: EMMA, ROBERT
-Dialogue:
-EMMA: "What do you want from me, Mr. Hale?"
-ROBERT: "Nothing. Only to see you safe."
+REF: CHAR_03_CHLOE, CHAR_04_ROSE
+PROMPT: Cinematic 16:9, photorealistic, Speaker crackles. ROSE: "Let your confession speak." CHLOE: "What confession?" Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
 
 CLIP_038
-Visual: Robert turns toward the rain-streaked window, his silver beard catching the light, Emma waiting behind him. No subtitles, no on-screen text, no watermark, no readable signs or documents.
-REF_IMAGES: EMMA, ROBERT
-Dialogue:
-EMMA: "Then why hide behind a trust?"
-ROBERT: "Because Ryan would have run if he knew who was watching."
+REF: CHAR_01_LILY, CHAR_02_NOAH
+PROMPT: Cinematic 16:9, photorealistic, Recording plays Noah voice. NOAH (recording): "After midnight, the money moves to me." LILY: "That is your voice." Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
 
 CLIP_039
-Visual: Intimate close two-shot, Robert speaks softly without thinking, and Emma freezes at the childhood nickname. No subtitles, no on-screen text, no watermark, no readable signs or documents.
-REF_IMAGES: EMMA, ROBERT
-Dialogue:
-ROBERT: "You don't have to be brave tonight, Emmie."
-EMMA: "What did you just call me?"
+REF: CHAR_02_NOAH, CHAR_03_CHLOE
+PROMPT: Cinematic 16:9, photorealistic, Recording continues. NOAH (recording): "One hundred eighty thousand, all of it." CHLOE: "You said it was your money." Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
 
 CLIP_040
-Visual: Emma stares at Robert with tears in her eyes in the quiet empty house, Robert turning away too quickly toward the window. No subtitles, no on-screen text, no watermark, no readable signs or documents.
-REF_IMAGES: EMMA, ROBERT
-Dialogue:
-EMMA: "Nobody has called me Emmie since I was a child."
-ROBERT: "Forgive me. It just slipped out."
+REF: CHAR_01_LILY, CHAR_04_ROSE
+PROMPT: Cinematic 16:9, photorealistic, Rose holds phone. ROSE: "Stay with Lily. The confession is next." LILY: "Mom, play the rest." Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
 
 CLIP_041
-Visual: Emma's phone rings in the empty living room, she answers with shaking hands while Robert listens nearby in silence. Ryan's voice is heard only through the phone speaker, Ryan is not visible, and nobody on screen moves their lips during that line. No subtitles, no on-screen text, no watermark, no readable signs or documents.
-REF_IMAGES: EMMA, ROBERT
-Dialogue:
-RYAN: "Emma, stop causing trouble at the house."
-EMMA: "Trouble? You sold our home while I was in a coma."
+REF: CHAR_01_LILY, CHAR_02_NOAH
+PROMPT: Cinematic 16:9, photorealistic, Recording plays. NOAH (recording): "Lily gets divorce papers January first." LILY: "You planned everything." Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
 
 CLIP_042
-Visual: Emma paces the bare floor with the phone to her ear, anger replacing shock, Robert watching with concern. Ryan's voice is heard only through the phone speaker, Ryan is not visible, and nobody on screen moves their lips during that line. No subtitles, no on-screen text, no watermark, no readable signs or documents.
-REF_IMAGES: EMMA, ROBERT
-Dialogue:
-RYAN: "I sold it to pay your hospital bills. I had no choice."
-EMMA: "Four hundred and twenty thousand dollars for bills you never showed me?"
+REF: CHAR_02_NOAH, CHAR_04_ROSE
+PROMPT: Cinematic 16:9, photorealistic, Noah panics. NOAH: "Turn it off!" ROSE: "You turned off your marriage first." Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
 
 CLIP_043
-Visual: Emma stops pacing and grips the phone tighter, glancing at Robert as Ryan's voice grows tense. Ryan's voice is heard only through the phone speaker, Ryan is not visible, and nobody on screen moves their lips during that line. No subtitles, no on-screen text, no watermark, no readable signs or documents.
-REF_IMAGES: EMMA, ROBERT
-Dialogue:
-RYAN: "The buyer owns it now. You need to leave tonight."
-EMMA: "The buyer told me I can stay. Why are you so afraid of him?"
+REF: CHAR_02_NOAH, CHAR_03_CHLOE
+PROMPT: Cinematic 16:9, photorealistic, Chloe steps back. CHLOE: "You told me she agreed to divorce." NOAH: "Chloe, listen to me." Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
 
 CLIP_044
-Visual: Emma's eyes widen as she hears Vanessa's voice in the background of the call, Robert stepping closer to listen. Vanessa's voice is heard only through the phone speaker, Vanessa is not visible, and nobody on screen moves their lips during that line. No subtitles, no on-screen text, no watermark, no readable signs or documents.
-REF_IMAGES: EMMA, ROBERT
-Dialogue:
-VANESSA: "Ryan, hang up. She's trying to trap you."
-EMMA: "Vanessa is with you. So this was never about hospital bills."
+REF: CHAR_02_NOAH, CHAR_03_CHLOE
+PROMPT: Cinematic 16:9, photorealistic, Recording final. NOAH (recording): "Then Chloe and I leave together, with her savings." CHLOE: "You recorded that too?" Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
 
 CLIP_045
-Visual: Emma stands tall in the center of her empty living room, speaking into the phone with quiet strength. Ryan's voice is heard only through the phone speaker, Ryan is not visible, and nobody on screen moves their lips during that line. No subtitles, no on-screen text, no watermark, no readable signs or documents.
-REF_IMAGES: EMMA, ROBERT
-Dialogue:
-RYAN: "If you fight this sale, you'll lose everything."
-EMMA: "I already lost my husband. I'm not losing my home too."
+REF: CHAR_01_LILY, CHAR_02_NOAH
+PROMPT: Cinematic 16:9, photorealistic, Silence in hall. LILY: "My savings. My house dream." NOAH: "I can explain." Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
 
 CLIP_046
-Visual: Emma quietly taps her phone screen to record, keeping her voice calm while Robert nods encouragement. Ryan's voice is heard only through the phone speaker, Ryan is not visible, and nobody on screen moves their lips during that line. No subtitles, no on-screen text, no watermark, no readable signs or documents.
-REF_IMAGES: EMMA, ROBERT
-Dialogue:
-EMMA: "Say it again, Ryan. Say how you sold the house."
-RYAN: "I signed what needed signing. That's all you need to know."
+REF: CHAR_01_LILY, CHAR_02_NOAH
+PROMPT: Cinematic 16:9, photorealistic, Lily angry. LILY: "Explain the kiss." NOAH: "That was a mistake." Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
 
 CLIP_047
-Visual: Close-up of Emma's face as realization hits, the phone still at her ear, tears spilling over. Ryan's voice is heard only through the phone speaker, Ryan is not visible, and nobody on screen moves their lips during that line. No subtitles, no on-screen text, no watermark, no readable signs or documents.
-REF_IMAGES: EMMA, ROBERT
-Dialogue:
-EMMA: "You signed for me?"
-RYAN: "I did what a husband had to do."
+REF: CHAR_02_NOAH, CHAR_03_CHLOE
+PROMPT: Cinematic 16:9, photorealistic, Chloe slaps table. CHLOE: "Was I a mistake too?" NOAH: "Do not start." Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
 
 CLIP_048
-Visual: The call ends and Emma lowers the phone, turning to Robert, who speaks with grave certainty. No subtitles, no on-screen text, no watermark, no readable signs or documents.
-REF_IMAGES: EMMA, ROBERT
-Dialogue:
-ROBERT: "He forged your signature, Emma."
-EMMA: "How can you be certain?"
+REF: CHAR_01_LILY, CHAR_04_ROSE
+PROMPT: Cinematic 16:9, photorealistic, Rose holds papers. ROSE: "The bank form was a transfer." LILY: "He tried to steal it all." Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
 
 CLIP_049
-Visual: Emma holds up her own phone without showing its screen, fear hardening into purpose, Robert watching her with quiet pride. No subtitles, no on-screen text, no watermark, no readable signs or documents.
-REF_IMAGES: EMMA, ROBERT
-Dialogue:
-EMMA: "I recorded every word he just said."
-ROBERT: "Keep it safe. By itself, it may not be enough."
+REF: CHAR_02_NOAH, CHAR_04_ROSE
+PROMPT: Cinematic 16:9, photorealistic, Guest murmurs. NOAH: "Rose recorded me illegally." ROSE: "I protected my daughter." Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
 
 CLIP_050
-Visual: Emma and Robert stand close in the dim room, her searching his face for the truth he is still withholding. No subtitles, no on-screen text, no watermark, no readable signs or documents.
-REF_IMAGES: EMMA, ROBERT
-Dialogue:
-ROBERT: "There is more I need to tell you. But not tonight."
-EMMA: "You know too much to be a stranger, Mr. Hale."
+REF: CHAR_01_LILY, CHAR_02_NOAH
+PROMPT: Cinematic 16:9, photorealistic, Lily faces Noah. LILY: "When did you stop loving me?" NOAH: "Lily, not here." Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
 
 CLIP_051
-Visual: Emma in her grey coat confronts Vanessa in her red coat inside a sleek real-estate office, both standing, tension high. No subtitles, no on-screen text, no watermark, no readable signs or documents.
-REF_IMAGES: EMMA, VANESSA
-Dialogue:
-EMMA: "You listed my house while I was unconscious."
-VANESSA: "Ryan brought me signed papers. I did my job."
+REF: CHAR_01_LILY, CHAR_03_CHLOE
+PROMPT: Cinematic 16:9, photorealistic, Chloe tears. CHLOE: "You said she was cold and rich." LILY: "I worked ten years for that money." Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
 
 CLIP_052
-Visual: Emma steps closer to Vanessa's desk, refusing to be dismissed, Vanessa's confident smile faltering. No subtitles, no on-screen text, no watermark, no readable signs or documents.
-REF_IMAGES: EMMA, VANESSA
-Dialogue:
-EMMA: "You knew my signature wasn't mine."
-VANESSA: "I knew Ryan wanted a fast sale. That's not a crime."
+REF: CHAR_01_LILY, CHAR_02_NOAH
+PROMPT: Cinematic 16:9, photorealistic, Noah reaches Lily. NOAH: "We can fix this." LILY: "Do not touch me." Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
 
 CLIP_053
-Visual: Vanessa turns away toward the office window, speaking too quickly, Emma catching the slip instantly. No subtitles, no on-screen text, no watermark, no readable signs or documents.
-REF_IMAGES: EMMA, VANESSA
-Dialogue:
-VANESSA: "The buyer paid cash so fast Ryan panicked and took it."
-EMMA: "Panicked? Why would Ryan panic if the sale was legal?"
+REF: CHAR_02_NOAH, CHAR_04_ROSE
+PROMPT: Cinematic 16:9, photorealistic, Rose phone call. ROSE: "Officer, we have the recording." NOAH: "You called police?" Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
 
 CLIP_054
-Visual: Vanessa folds her arms defensively in her red coat while Emma presses her, the office suddenly feeling very small. No subtitles, no on-screen text, no watermark, no readable signs or documents.
-REF_IMAGES: EMMA, VANESSA
-Dialogue:
-VANESSA: "He thought the buyer knew something. He wanted us gone that night."
-EMMA: "Us. So you were leaving with him."
+REF: CHAR_01_LILY, CHAR_04_ROSE
+PROMPT: Cinematic 16:9, photorealistic, Lily shocked. LILY: "Mom, police?" ROSE: "Fraud is not a family secret." Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
 
 CLIP_055
-Visual: Emma holds Vanessa's gaze without flinching, calm and devastating, as Vanessa looks away first. No subtitles, no on-screen text, no watermark, no readable signs or documents.
-REF_IMAGES: EMMA, VANESSA
-Dialogue:
-VANESSA: "Ryan promised me a new life. He said you might never wake up."
-EMMA: "Thank you for finally telling the truth, Vanessa."
+REF: CHAR_02_NOAH, CHAR_03_CHLOE
+PROMPT: Cinematic 16:9, photorealistic, Chloe grabs bag. CHLOE: "I am leaving." NOAH: "Chloe, wait." Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
 
 CLIP_056
-Visual: Back in the empty house the next afternoon, Emma kneels before the old desk Ryan left behind in the study and pulls open a stuck drawer, Robert standing behind her. No subtitles, no on-screen text, no watermark, no readable signs or documents.
-REF_IMAGES: EMMA, ROBERT
-Dialogue:
-EMMA: "Ryan left his desk. Maybe he left answers too."
-ROBERT: "Search it. You deserve every answer he hid."
+REF: CHAR_01_LILY, CHAR_03_CHLOE
+PROMPT: Cinematic 16:9, photorealistic, Chloe at door. CHLOE: "You used both of us." LILY: "At least you can walk away." Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
 
 CLIP_057
-Visual: Emma lifts a thick bundle of old envelopes from the drawer, the paper blurred and unreadable to camera, her hands trembling. No subtitles, no on-screen text, no watermark, no readable signs or documents.
-REF_IMAGES: EMMA, ROBERT
-Dialogue:
-EMMA: "These letters are addressed to me. Dozens of them."
-ROBERT: "Read the dates, Emma."
+REF: CHAR_02_NOAH, CHAR_04_ROSE
+PROMPT: Cinematic 16:9, photorealistic, Noah alone center. NOAH: "Everyone stop staring." ROSE: "You wanted everyone to see." Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
 
 CLIP_058
-Visual: Emma sits on the bare floor surrounded by opened envelopes, reading aloud with growing horror, letters unreadable to camera. No subtitles, no on-screen text, no watermark, no readable signs or documents.
-REF_IMAGES: EMMA, ROBERT
-Dialogue:
-EMMA: "'March 2019.' 'June 2021.' 'December last year.'"
-EMMA: "Someone wrote to me for years, and Ryan hid every letter."
+REF: CHAR_01_LILY, CHAR_02_NOAH
+PROMPT: Cinematic 16:9, photorealistic, Lily removes ring. LILY: "Happy New Year, Noah." NOAH: "Put that ring back." Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
 
 CLIP_059
-Visual: Emma traces the handwriting on an envelope with her fingertip, recognition dawning, then looks up slowly at Robert, who realizes he has said too much. No subtitles, no on-screen text, no watermark, no readable signs or documents.
-REF_IMAGES: EMMA, ROBERT
-Dialogue:
-EMMA: "This handwriting... it's on my sixth birthday card."
-ROBERT: "You kept that card?"
+REF: CHAR_01_LILY, CHAR_04_ROSE
+PROMPT: Cinematic 16:9, photorealistic, Ring on table. LILY: "You removed it at 11:59." ROSE: "And truth returned at 12:01." Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
 
 CLIP_060
-Visual: Emma rises slowly from the floor clutching the letters, facing Robert in the quiet empty house as the light dims around them, ending on her stunned face. No subtitles, no on-screen text, no watermark, no readable signs or documents.
-REF_IMAGES: EMMA, ROBERT
-Dialogue:
-EMMA: "Mr. Hale, who are you really?"
-ROBERT: "Emma, there's something about your father you need to hear."
+REF: CHAR_01_LILY, CHAR_02_NOAH
+PROMPT: Cinematic 16:9, photorealistic, Police lights outside window. NOAH: "Lily, tell them it is a misunderstanding." LILY: "No. It is a confession." Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.

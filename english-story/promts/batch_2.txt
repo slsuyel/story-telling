@@ -1,419 +1,239 @@
 CLIP_061
-Visual: Cinematic close two-shot in Emma's empty living room, late afternoon light through bare windows, Emma in a grey coat clutching a bundle of old letters, Robert in a dark coat standing before her with tears in his eyes. No subtitles, no on-screen text, no watermark, no readable signs or documents.
-REF_IMAGES: EMMA, ROBERT
-Dialogue:
-ROBERT: "I'm not a stranger, Emma. I'm your father."
-EMMA: "No. My father died when I was six. Don't say that."
+REF: CHAR_02_NOAH
+PROMPT: Cinematic 16:9, photorealistic, Officer enters, text-only officer voice off camera. OFFICER: "Noah Carter, we need your statement." NOAH: "This is my wife's party." Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
 
 CLIP_062
-Visual: Cinematic over-the-shoulder shot in the empty living room, Emma stepping back toward the bare fireplace, shaking her head, Robert keeping a respectful distance with his hands raised gently. No subtitles, no on-screen text, no watermark, no readable signs or documents.
-REF_IMAGES: EMMA, ROBERT
-Dialogue:
-ROBERT: "Your mother told you I died. It wasn't true, Emmie."
-EMMA: "Only my father ever called me that."
+REF: CHAR_04_ROSE
+PROMPT: Cinematic 16:9, photorealistic, Rose gives phone. ROSE: "The recording is here." OFFICER: "We will verify it." Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
 
 CLIP_063
-Visual: Cinematic close-up on Emma's stunned face, then Robert taking a small worn photograph from his wallet, its image turned away from camera. No subtitles, no on-screen text, no watermark, no readable signs or documents.
-REF_IMAGES: EMMA, ROBERT
-Dialogue:
-ROBERT: "You fell off your red bicycle. I carried you home."
-EMMA: "I still have the scar on my knee. It's really you."
+REF: CHAR_01_LILY
+PROMPT: Cinematic 16:9, photorealistic, Lily shaking. LILY: "He tried to take one hundred eighty thousand." OFFICER: "Did you sign the transfer?" Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
 
 CLIP_064
-Visual: Cinematic wide shot of the empty living room, Emma sinking down to sit on the wide window ledge, Robert standing far across the bare floor, both avoiding eye contact as grief settles in. No subtitles, no on-screen text, no watermark, no readable signs or documents.
-REF_IMAGES: EMMA, ROBERT
-Dialogue:
-ROBERT: "Our divorce was bitter. Your mother wanted me erased."
-EMMA: "She let me grieve a man who was still alive?"
+REF: CHAR_01_LILY, CHAR_04_ROSE
+PROMPT: Cinematic 16:9, photorealistic, Lily shakes head. LILY: "My mother stopped me." ROSE: "She never signed." Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
 
 CLIP_065
-Visual: Cinematic close-up of Emma's trembling hands holding the bundle of old letters in her lap on the window ledge, Robert watching her with quiet shame. No subtitles, no on-screen text, no watermark, no readable signs or documents.
-REF_IMAGES: EMMA, ROBERT
-Dialogue:
-ROBERT: "I wrote every birthday. Your mother sent them all back."
-EMMA: "And I never knew. I thought I had no one left."
+REF: CHAR_02_NOAH
+PROMPT: Cinematic 16:9, photorealistic, Noah defensive. NOAH: "No money moved." OFFICER: "Attempted fraud is still serious." Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
 
 CLIP_066
-Visual: Cinematic medium shot, Emma looking toward Ryan's study doorway, anger rising through her tears as she grips the letters tighter. No subtitles, no on-screen text, no watermark, no readable signs or documents.
-REF_IMAGES: EMMA, ROBERT
-Dialogue:
-EMMA: "After Mom died, the letters reached here. Ryan hid them."
-ROBERT: "He blocked my calls too. Every single time."
+REF: CHAR_02_NOAH, CHAR_03_CHLOE
+PROMPT: Cinematic 16:9, photorealistic, Chloe returns at door. CHLOE: "I will tell the truth." NOAH: "Chloe, do not." Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
 
 CLIP_067
-Visual: Cinematic two-shot by the front window, Robert looking out at the street, Emma standing beside him still holding the letters. No subtitles, no on-screen text, no watermark, no readable signs or documents.
-REF_IMAGES: EMMA, ROBERT
-Dialogue:
-EMMA: "Then why buy my house under another name?"
-ROBERT: "I saw the listing, knew this house, and knew something was wrong."
+REF: CHAR_01_LILY, CHAR_03_CHLOE
+PROMPT: Cinematic 16:9, photorealistic, Chloe faces officer. CHLOE: "He promised me a new life with her money." LILY: "Thank you for saying it." Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
 
 CLIP_068
-Visual: Cinematic close-up, Emma turning on Robert with raw anger, tears streaming, Robert absorbing her words without defending himself. No subtitles, no on-screen text, no watermark, no readable signs or documents.
-REF_IMAGES: EMMA, ROBERT
-Dialogue:
-EMMA: "Where were you at my wedding? In that hospital?"
-ROBERT: "I tried, Emma. And I failed you anyway."
+REF: CHAR_02_NOAH, CHAR_03_CHLOE
+PROMPT: Cinematic 16:9, photorealistic, Noah angry. NOAH: "You betrayed me." CHLOE: "You betrayed everyone first." Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
 
 CLIP_069
-Visual: Cinematic slow push-in on Emma wiping her tears, torn between grief for her late mother and anger at the lie, Robert waiting silently. No subtitles, no on-screen text, no watermark, no readable signs or documents.
-REF_IMAGES: EMMA, ROBERT
-Dialogue:
-EMMA: "I can't forgive you today. I can't even forgive her."
-ROBERT: "I'm not asking you to. I only want you safe."
+REF: CHAR_02_NOAH
+PROMPT: Cinematic 16:9, photorealistic, Officer leads Noah. OFFICER: "Come with us." NOAH: "Lily, please." Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
 
 CLIP_070
-Visual: Cinematic wide shot, Emma standing in the center of her empty living room looking around at her home with new determination, Robert waiting behind her. No subtitles, no on-screen text, no watermark, no readable signs or documents.
-REF_IMAGES: EMMA, ROBERT
-Dialogue:
-EMMA: "He sold my home while I was in a coma. He'll answer for it."
-ROBERT: "Then let me show you what I found."
+REF: CHAR_01_LILY, CHAR_04_ROSE
+PROMPT: Cinematic 16:9, photorealistic, Lily firm. LILY: "You left me at midnight." ROSE: "Now leave with dignity, Noah." Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
 
 CLIP_071
-Visual: Cinematic medium shot in the bare kitchen, Robert placing a plain closed folder on a small folding table he brought in, Emma on a folding chair opposite with her arms folded protectively. No subtitles, no on-screen text, no watermark, no readable signs or documents.
-REF_IMAGES: EMMA, ROBERT
-Dialogue:
-ROBERT: "I bought it to stop Ryan disappearing with the money."
-EMMA: "Four hundred and twenty thousand dollars. My whole life."
+REF: CHAR_01_LILY, CHAR_04_ROSE
+PROMPT: Cinematic 16:9, photorealistic, Guests leave quietly. LILY: "Mom, I feel ashamed." ROSE: "Shame belongs to him." Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
 
 CLIP_072
-Visual: Cinematic close-up of Robert's phone lying face-down on the small folding table beside the folder, Emma staring at it with dread. No subtitles, no on-screen text, no watermark, no readable signs or documents.
-REF_IMAGES: EMMA, ROBERT
-Dialogue:
-ROBERT: "Before closing, I recorded Ryan talking about the power of attorney."
-EMMA: "Play it. I need to hear him say it."
+REF: CHAR_01_LILY, CHAR_04_ROSE
+PROMPT: Cinematic 16:9, photorealistic, Rose hugs Lily. ROSE: "Cry tonight. Rise tomorrow. Please subscribe for January first." LILY: "Tomorrow is January first." Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
 
 CLIP_073
-Visual: Cinematic close two-shot at the small folding table, Emma and Robert listening to a phone speaker, Emma's face crumpling as her husband's recorded voice fills the bare kitchen. Ryan's voice is heard only through the phone speaker, Ryan is not visible, and nobody on screen moves their lips during that line. No subtitles, no on-screen text, no watermark, no readable signs or documents.
-REF_IMAGES: EMMA, ROBERT
-Dialogue:
-RYAN: "She's in a coma. I signed her name myself. Nobody will check."
-EMMA: "I was fighting to live, and he was forging my name."
+REF: CHAR_01_LILY, CHAR_04_ROSE
+PROMPT: Cinematic 16:9, photorealistic, Empty hall confetti. LILY: "I planned a house this year." ROSE: "You still will. Without him." Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
 
 CLIP_074
-Visual: Cinematic medium shot, Emma standing abruptly from the small folding table, grief hardening into resolve, Robert looking up at her. No subtitles, no on-screen text, no watermark, no readable signs or documents.
-REF_IMAGES: EMMA, ROBERT
-Dialogue:
-EMMA: "I'm taking this to the police and a lawyer."
-ROBERT: "And I'll stand beside you, if you'll let me."
+REF: CHAR_01_LILY, CHAR_03_CHLOE
+PROMPT: Cinematic 16:9, photorealistic, Chloe approaches Lily. CHLOE: "I am sorry." LILY: "You knew he was married." Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
 
 CLIP_075
-Visual: Cinematic close-up of Emma picking up her buzzing phone from the small folding table, screen turned away from camera, reading with shaking hands, Robert leaning in with concern. No subtitles, no on-screen text, no watermark, no readable signs or documents.
-REF_IMAGES: EMMA, ROBERT
-Dialogue:
-EMMA: "He says if I cause trouble, I'll regret it."
-ROBERT: "Save that message. Threats only prove he's scared."
+REF: CHAR_01_LILY, CHAR_03_CHLOE
+PROMPT: Cinematic 16:9, photorealistic, Chloe cries. CHLOE: "He said you were already gone." LILY: "I was standing right here." Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
 
 CLIP_076
-Visual: Cinematic two-shot in the hallway, Robert speaking quietly on his phone with his back partly turned, Emma listening from the doorway. No subtitles, no on-screen text, no watermark, no readable signs or documents.
-REF_IMAGES: EMMA, ROBERT
-Dialogue:
-ROBERT: "The lawyer froze the sale money until this is investigated."
-EMMA: "Good. Let Ryan feel what losing everything is like."
+REF: CHAR_03_CHLOE, CHAR_04_ROSE
+PROMPT: Cinematic 16:9, photorealistic, Rose between them. ROSE: "Sorry does not erase choice." CHLOE: "I know." Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
 
 CLIP_077
-Visual: Cinematic shot in a sleek apartment at night, Vanessa in a red coat pacing with her phone, Ryan lounging on the sofa avoiding her eyes. No subtitles, no on-screen text, no watermark, no readable signs or documents.
-REF_IMAGES: VANESSA, RYAN
-Dialogue:
-VANESSA: "The money is frozen, Ryan. The bank won't release a single dollar."
-RYAN: "It's a paperwork delay. Stop panicking over nothing."
+REF: CHAR_01_LILY, CHAR_03_CHLOE
+PROMPT: Cinematic 16:9, photorealistic, Chloe leaves. CHLOE: "I will testify." LILY: "Then do it." Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
 
 CLIP_078
-Visual: Cinematic close two-shot, Vanessa standing over Ryan, suspicion growing, Ryan forcing a smile that does not reach his eyes. No subtitles, no on-screen text, no watermark, no readable signs or documents.
-REF_IMAGES: VANESSA, RYAN
-Dialogue:
-VANESSA: "You promised we'd leave this week with all of it."
-RYAN: "We will. I still have cash hidden away. Just trust me."
+REF: CHAR_01_LILY, CHAR_04_ROSE
+PROMPT: Cinematic 16:9, photorealistic, Lily picks ring. LILY: "What do I do with this?" ROSE: "Sell it. Start your house fund again." Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
 
 CLIP_079
-Visual: Cinematic close-up on Vanessa alone by the apartment window, city lights behind her, doubt and fear crossing her face as she looks at her phone. No subtitles, no on-screen text, no watermark, no readable signs or documents.
-REF_IMAGES: VANESSA
-Dialogue:
-VANESSA: "Emma never signed anything in front of me. Ryan brought every paper himself."
-VANESSA: "What have I helped him do?"
+REF: CHAR_01_LILY, CHAR_04_ROSE
+PROMPT: Cinematic 16:9, photorealistic, Mother daughter smile weak. LILY: "You always have a plan." ROSE: "Mothers listen behind doors." Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
 
 CLIP_080
-Visual: Cinematic warm close-up of Emma at her front door in the evening, Robert beside her, Emma looking out at the quiet street with calm courage. No subtitles, no on-screen text, no watermark, no readable signs or documents.
-REF_IMAGES: EMMA, ROBERT
-Dialogue:
-ROBERT: "Tomorrow we meet Vanessa. She could be our witness."
-EMMA: "She helped him take my home. Now she can help me get it back."
+REF: CHAR_01_LILY, CHAR_04_ROSE
+PROMPT: Cinematic 16:9, photorealistic, Lily smiles. LILY: "My new beginning starts now." ROSE: "January first starts now." Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
 
 CLIP_081
-Visual: Cinematic wide shot of a quiet café corner, Emma and Robert seated at a small table, Vanessa in a red coat hesitating before sitting down opposite them. No subtitles, no on-screen text, no watermark, no readable signs or documents.
-REF_IMAGES: EMMA, ROBERT, VANESSA
-Dialogue:
-VANESSA: "I shouldn't be here. Ryan would lose his mind if he knew."
-EMMA: "Ryan already tried to bury my life. Sit down, Vanessa."
+REF: CHAR_01_LILY, CHAR_04_ROSE
+PROMPT: Cinematic 16:9, photorealistic, Sunrise Jan 1 kitchen. LILY: "I did not sleep." ROSE: "Coffee first. Lawyer second." Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
 
 CLIP_082
-Visual: Cinematic close three-shot at the café table, Vanessa clutching her handbag defensively, Emma leaning forward, Robert calm and watchful. No subtitles, no on-screen text, no watermark, no readable signs or documents.
-REF_IMAGES: EMMA, ROBERT, VANESSA
-Dialogue:
-VANESSA: "I only listed the house. I never touched any legal papers."
-ROBERT: "Then tell us who did, and you may still save yourself."
+REF: CHAR_01_LILY
+PROMPT: Cinematic 16:9, photorealistic, Phone rings lawyer off camera. LAWYER: "Your savings are frozen and safe." LILY: "All one hundred eighty thousand?" Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
 
 CLIP_083
-Visual: Cinematic close-up on Vanessa's guilty face, tears forming, Emma listening with controlled anger across the table. No subtitles, no on-screen text, no watermark, no readable signs or documents.
-REF_IMAGES: EMMA, VANESSA
-Dialogue:
-VANESSA: "Ryan forged the power of attorney. He brought it to me already signed."
-EMMA: "With my name, while I lay unconscious in a hospital bed."
+REF: CHAR_04_ROSE
+PROMPT: Cinematic 16:9, photorealistic, Lawyer confirms. LAWYER: "Every dollar is protected." ROSE: "Thank God." Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
 
 CLIP_084
-Visual: Cinematic medium shot, Vanessa shaking her head in shame, Robert sliding a glass of water toward her without a word. No subtitles, no on-screen text, no watermark, no readable signs or documents.
-REF_IMAGES: ROBERT, VANESSA
-Dialogue:
-VANESSA: "He told me you signed before the crash. I wanted to believe him."
-ROBERT: "And you listed her house while she lay in a coma."
+REF: CHAR_01_LILY, CHAR_04_ROSE
+PROMPT: Cinematic 16:9, photorealistic, Lily cries relief. LILY: "He almost took everything." ROSE: "Almost is not everything." Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
 
 CLIP_085
-Visual: Cinematic close two-shot, Emma's eyes filling as Vanessa finally meets her gaze and breaks down. No subtitles, no on-screen text, no watermark, no readable signs or documents.
-REF_IMAGES: EMMA, VANESSA
-Dialogue:
-VANESSA: "I suspected something was wrong, and I stayed silent. I'm so sorry."
-EMMA: "Sorry won't give me back those three weeks, Vanessa."
+REF: CHAR_01_LILY, CHAR_04_ROSE
+PROMPT: Cinematic 16:9, photorealistic, Doorbell rings. LILY: "Who comes on January first?" ROSE: "Maybe truth again." Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
 
 CLIP_086
-Visual: Cinematic shot at the café table, Vanessa pulling a plain envelope from her bag and pushing it toward Emma with trembling hands. No subtitles, no on-screen text, no watermark, no readable signs or documents.
-REF_IMAGES: EMMA, ROBERT, VANESSA
-Dialogue:
-VANESSA: "Ryan booked one ticket, in his name only."
-EMMA: "So he was leaving you too. With everything."
+REF: CHAR_01_LILY, CHAR_03_CHLOE
+PROMPT: Cinematic 16:9, photorealistic, Chloe at door with envelope. CHLOE: "Noah left this at my place." LILY: "What is it?" Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
 
 CLIP_087
-Visual: Cinematic close-up on Vanessa straightening in her chair, fear giving way to resolve, Emma and Robert exchanging a glance. No subtitles, no on-screen text, no watermark, no readable signs or documents.
-REF_IMAGES: EMMA, ROBERT, VANESSA
-Dialogue:
-VANESSA: "I'll testify. I kept his messages, and I'll hand over everything."
-ROBERT: "With our recordings, that ends his lies."
+REF: CHAR_03_CHLOE, CHAR_04_ROSE
+PROMPT: Cinematic 16:9, photorealistic, Envelope divorce papers. CHLOE: "Divorce papers dated today." ROSE: "He prepared your ending." Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
 
 CLIP_088
-Visual: Cinematic medium shot outside the café, Emma and Vanessa standing apart on the sidewalk, Robert waiting a few steps behind Emma. No subtitles, no on-screen text, no watermark, no readable signs or documents.
-REF_IMAGES: EMMA, ROBERT, VANESSA
-Dialogue:
-EMMA: "I may never forgive you, but telling the truth is a start."
-VANESSA: "It's more than Ryan ever gave either of us."
+REF: CHAR_01_LILY, CHAR_03_CHLOE
+PROMPT: Cinematic 16:9, photorealistic, Lily reads. LILY: "He wanted the house money too." CHLOE: "I did not know." Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
 
 CLIP_089
-Visual: Cinematic shot in Vanessa's apartment at night, Vanessa in her red coat speaking into her phone with a steady voice, deliberately setting a trap, then lowering the phone with a slow breath. No subtitles, no on-screen text, no watermark, no readable signs or documents.
-REF_IMAGES: VANESSA
-Dialogue:
-VANESSA: "Ryan, the buyer was Emma's father. He knows everything."
-VANESSA: "If you left anything in that house, get it tonight."
+REF: CHAR_01_LILY, CHAR_04_ROSE
+PROMPT: Cinematic 16:9, photorealistic, Rose takes papers. ROSE: "Our lawyer will answer." LILY: "I will sign my freedom, not his theft." Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
 
 CLIP_090
-Visual: Cinematic dark shot of Ryan alone in a parked car at night, gripping the steering wheel, fury and panic on his face as he stares toward Emma's street. No subtitles, no on-screen text, no watermark, no readable signs or documents.
-REF_IMAGES: RYAN
-Dialogue:
-RYAN: "Her father? That old man ruined everything."
-RYAN: "My cash is still under that study floor. I'm getting it tonight."
+REF: CHAR_01_LILY, CHAR_03_CHLOE
+PROMPT: Cinematic 16:9, photorealistic, Chloe leaves envelope. CHLOE: "I am done with him." LILY: "So am I." Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
 
 CLIP_091
-Visual: Cinematic night shot inside Emma's dark study, Ryan climbing in through the window with a small flashlight, kneeling to lift a loose floorboard beside the old desk, unaware he is watched. No subtitles, no on-screen text, no watermark, no readable signs or documents.
-REF_IMAGES: RYAN
-Dialogue:
-RYAN: "Come on, come on. It's right here."
-RYAN: "One more minute and I'm gone for good."
+REF: CHAR_01_LILY
+PROMPT: Cinematic 16:9, photorealistic, Lawyer office Jan 2. LAWYER: "We file first." LILY: "I want my name back." Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
 
 CLIP_092
-Visual: Cinematic dramatic shot as the study light snaps on, Emma in her grey coat standing in the doorway, Ryan freezing on his knees beside the lifted floorboard. No subtitles, no on-screen text, no watermark, no readable signs or documents.
-REF_IMAGES: EMMA, RYAN
-Dialogue:
-EMMA: "Looking for the money you stole from your unconscious wife?"
-RYAN: "Emma, wait. This isn't what it looks like."
+REF: CHAR_04_ROSE
+PROMPT: Cinematic 16:9, photorealistic, Rose beside Lily. ROSE: "And her savings protected." LAWYER: "Already done." Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
 
 CLIP_093
-Visual: Cinematic medium shot, Robert stepping into the doorway beside Emma in his dark coat, Ryan backing toward the desk, cornered. No subtitles, no on-screen text, no watermark, no readable signs or documents.
-REF_IMAGES: EMMA, ROBERT, RYAN
-Dialogue:
-ROBERT: "Step back, Ryan. It's over."
-RYAN: "You. You set me up with that trust, didn't you?"
+REF: CHAR_01_LILY, CHAR_02_NOAH
+PROMPT: Cinematic 16:9, photorealistic, Noah calls phone. NOAH (phone): "Lily, I am sorry." LILY: "Sorry came after police." Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
 
 CLIP_094
-Visual: Cinematic close three-shot in the study, Ryan gesturing desperately between Emma and Robert, trying to shift the blame. No subtitles, no on-screen text, no watermark, no readable signs or documents.
-REF_IMAGES: EMMA, ROBERT, RYAN
-Dialogue:
-RYAN: "Your mother poisoned you against him, Emma. I was protecting you."
-EMMA: "Don't you dare hide behind my late mother."
+REF: CHAR_01_LILY, CHAR_02_NOAH
+PROMPT: Cinematic 16:9, photorealistic, Noah pleads. NOAH (phone): "Chloe meant nothing." LILY: "Then you destroyed us for nothing." Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
 
 CLIP_095
-Visual: Cinematic close-up on Emma confronting Ryan face to face, steady and unafraid, Robert standing guard behind her. No subtitles, no on-screen text, no watermark, no readable signs or documents.
-REF_IMAGES: EMMA, ROBERT, RYAN
-Dialogue:
-RYAN: "You signed those papers before the crash. You just forgot."
-EMMA: "I signed nothing, Ryan. And you know it."
+REF: CHAR_01_LILY, CHAR_04_ROSE
+PROMPT: Cinematic 16:9, photorealistic, Lily hangs up. ROSE: "Good." LILY: "My hand is shaking." Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
 
 CLIP_096
-Visual: Cinematic shot of Robert holding up his phone on speaker, Ryan's recorded voice playing from the phone while Ryan's lips stay closed and his face drains of color, Emma watching him. No subtitles, no on-screen text, no watermark, no readable signs or documents.
-REF_IMAGES: EMMA, ROBERT, RYAN
-Dialogue:
-RYAN: "She's in a coma. I signed her name myself."
-ROBERT: "Your own voice, Ryan. Shall I play it again?"
+REF: CHAR_01_LILY
+PROMPT: Cinematic 16:9, photorealistic, Bank office. BANKER: "Your account is only in your name now." LILY: "One hundred eighty thousand, safe." Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
 
 CLIP_097
-Visual: Cinematic close-up of Ryan sinking down to sit on the edge of the old desk, head in his hands, bravado collapsing into despair. No subtitles, no on-screen text, no watermark, no readable signs or documents.
-REF_IMAGES: RYAN
-Dialogue:
-RYAN: "I was drowning in debt. I thought she'd never find out."
-RYAN: "I never meant for it to go this far."
+REF: CHAR_01_LILY, CHAR_04_ROSE
+PROMPT: Cinematic 16:9, photorealistic, Rose smiles. ROSE: "Your house dream lives." LILY: "Smaller house. Bigger peace." Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
 
 CLIP_098
-Visual: Cinematic shot of the study doorway as Vanessa in her red coat arrives breathlessly, Emma and Robert turning toward her, Ryan rising in shock. No subtitles, no on-screen text, no watermark, no readable signs or documents.
-REF_IMAGES: EMMA, ROBERT, VANESSA
-Dialogue:
-VANESSA: "I followed him here. I knew he'd come back for the cash."
-EMMA: "Then stay, Vanessa. Finish what you started at the café."
+REF: CHAR_01_LILY, CHAR_04_ROSE
+PROMPT: Cinematic 16:9, photorealistic, House viewing small cottage. LILY: "This feels like mine." ROSE: "Because no liar stands here." Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
 
 CLIP_099
-Visual: Cinematic close shot of Vanessa speaking into her phone on speaker, Emma and Robert listening beside her, no other faces visible. No subtitles, no on-screen text, no watermark, no readable signs or documents.
-REF_IMAGES: EMMA, ROBERT, VANESSA
-Dialogue:
-VANESSA: "Yes, officer. Ryan forged Emma's signature. I listed the house for him."
-VANESSA: "I'll testify to all of it. Every word is true."
+REF: CHAR_01_LILY, CHAR_04_ROSE
+PROMPT: Cinematic 16:9, photorealistic, Lily touches window. LILY: "I can start again." ROSE: "You already did at midnight." Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
 
 CLIP_100
-Visual: Cinematic wide shot of the study, Ryan standing alone by the desk, Emma and Robert facing him together in the doorway light. No subtitles, no on-screen text, no watermark, no readable signs or documents.
-REF_IMAGES: EMMA, ROBERT, RYAN
-Dialogue:
-RYAN: "You all planned this together. You trapped me."
-EMMA: "I recorded your call too, Ryan. Your own lies trapped you."
+REF: CHAR_01_LILY, CHAR_02_NOAH
+PROMPT: Cinematic 16:9, photorealistic, Noah outside cottage. NOAH: "Lily, please listen." LILY: "You followed me?" Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
 
 CLIP_101
-Visual: Cinematic close two-shot, Ryan pleading with open hands toward Emma, Emma unmoved with her arms folded. No subtitles, no on-screen text, no watermark, no readable signs or documents.
-REF_IMAGES: EMMA, RYAN
-Dialogue:
-RYAN: "Emma, please. We were happy once. Don't destroy my life."
-EMMA: "You sold my home while I couldn't even open my eyes."
+REF: CHAR_02_NOAH, CHAR_04_ROSE
+PROMPT: Cinematic 16:9, photorealistic, Rose steps forward. ROSE: "Leave, Noah." NOAH: "I lost Chloe. I lost everything." Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
 
 CLIP_102
-Visual: Cinematic medium shot, Ryan gesturing toward the lifted floorboard where the hidden cash sits, Emma shaking her head slowly. No subtitles, no on-screen text, no watermark, no readable signs or documents.
-REF_IMAGES: EMMA, RYAN
-Dialogue:
-RYAN: "Take the cash back, all of it. Just call this off."
-EMMA: "You can't buy your way out of what you did to me."
+REF: CHAR_01_LILY, CHAR_02_NOAH
+PROMPT: Cinematic 16:9, photorealistic, Lily calm. LILY: "You lost what you betrayed." NOAH: "I still love you." Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
 
 CLIP_103
-Visual: Cinematic close-up on Emma, calm and final, Robert's steady presence at her shoulder, Ryan blurred in the background. No subtitles, no on-screen text, no watermark, no readable signs or documents.
-REF_IMAGES: EMMA, ROBERT, RYAN
-Dialogue:
-EMMA: "This house was never about money. It was my home, and you stole it."
-ROBERT: "And tonight, she takes it back."
+REF: CHAR_01_LILY, CHAR_02_NOAH
+PROMPT: Cinematic 16:9, photorealistic, Lily firm. LILY: "Love does not kiss another woman at 11:59." NOAH: "I was drunk." Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
 
 CLIP_104
-Visual: Cinematic night shot through the front window, distant flashing lights reflecting on the glass with no faces outside, Emma and Robert turning toward the sound of approaching sirens. No subtitles, no on-screen text, no watermark, no readable signs or documents.
-REF_IMAGES: EMMA, ROBERT
-Dialogue:
-EMMA: "That's the police. There's nowhere left to run."
-ROBERT: "Walk out calmly, Ryan. Don't make this worse."
+REF: CHAR_02_NOAH, CHAR_04_ROSE
+PROMPT: Cinematic 16:9, photorealistic, Rose sharp. ROSE: "Your recording was sober." NOAH: "Rose, please." Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
 
 CLIP_105
-Visual: Cinematic wide night shot from inside the hallway, Ryan walking out of the front door alone with his hands raised, seen from behind, Emma and Robert watching from the doorway, no other faces visible. No subtitles, no on-screen text, no watermark, no readable signs or documents.
-REF_IMAGES: EMMA, ROBERT, RYAN
-Dialogue:
-RYAN: "I'm coming out. My hands are up."
-EMMA: "Goodbye, Ryan."
+REF: CHAR_01_LILY, CHAR_02_NOAH
+PROMPT: Cinematic 16:9, photorealistic, Lily closes gate. LILY: "January first was my answer." NOAH: "Do not end us." Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
 
 CLIP_106
-Visual: Cinematic shot on the front step at night, Vanessa in her red coat turning away from the street and facing Emma with quiet finality. No subtitles, no on-screen text, no watermark, no readable signs or documents.
-REF_IMAGES: EMMA, VANESSA
-Dialogue:
-VANESSA: "I'm done with him, Emma. He used us both."
-EMMA: "Then testify, and never let him use you again."
+REF: CHAR_01_LILY, CHAR_04_ROSE
+PROMPT: Cinematic 16:9, photorealistic, Noah walks away. ROSE: "He ended it. You survived it." LILY: "I am still standing." Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
 
 CLIP_107
-Visual: Cinematic shot the next morning in the bare kitchen, Robert explaining gently across the small folding table, Emma listening with a mug in both hands, sunlight filling the room. No subtitles, no on-screen text, no watermark, no readable signs or documents.
-REF_IMAGES: EMMA, ROBERT
-Dialogue:
-ROBERT: "If the power of attorney was forged, the sale can be undone."
-EMMA: "So he never had the right to sell my house at all."
+REF: CHAR_01_LILY, CHAR_04_ROSE
+PROMPT: Cinematic 16:9, photorealistic, Cottage keys in Lily hand. LILY: "My first key alone." ROSE: "Not alone. With your mother." Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
 
 CLIP_108
-Visual: Cinematic close two-shot weeks later, Robert placing a plain closed folder in front of Emma in the kitchen, now with a simple wooden table and chairs, Emma touching it with disbelief and relief. No subtitles, no on-screen text, no watermark, no readable signs or documents.
-REF_IMAGES: EMMA, ROBERT
-Dialogue:
-ROBERT: "The trust is transferring the house back to you, where it belongs."
-EMMA: "It's mine again. Really mine."
+REF: CHAR_01_LILY, CHAR_04_ROSE
+PROMPT: Cinematic 16:9, photorealistic, Inside cottage boxes. LILY: "New year, new home." ROSE: "New rules too." Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
 
 CLIP_109
-Visual: Cinematic shot of Emma and Robert standing at the front gate in daylight, looking down the quiet street, a sense of closure between them. No subtitles, no on-screen text, no watermark, no readable signs or documents.
-REF_IMAGES: EMMA, ROBERT
-Dialogue:
-EMMA: "Ryan pleaded guilty. Vanessa kept her word and testified."
-ROBERT: "The court will handle the money. You're free of him."
+REF: CHAR_01_LILY, CHAR_04_ROSE
+PROMPT: Cinematic 16:9, photorealistic, Lily laughs. LILY: "No secret phones." ROSE: "No secret forms." Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
 
 CLIP_110
-Visual: Cinematic close-up of Emma changing the front door lock with Robert holding the toolbox, a small hopeful smile on her face. No subtitles, no on-screen text, no watermark, no readable signs or documents.
-REF_IMAGES: EMMA, ROBERT
-Dialogue:
-EMMA: "The divorce is filed. New locks, new keys, new life."
-ROBERT: "And this time, nobody gets in without your permission."
+REF: CHAR_01_LILY, CHAR_03_CHLOE
+PROMPT: Cinematic 16:9, photorealistic, Phone message Chloe. CHLOE (phone): "I testified today." LILY: "Thank you." Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
 
 CLIP_111
-Visual: Cinematic warm wide shot of Emma and Robert painting the front porch together on a bright morning, both in work clothes, laughing softly. No subtitles, no on-screen text, no watermark, no readable signs or documents.
-REF_IMAGES: EMMA, ROBERT
-Dialogue:
-ROBERT: "You always did paint outside the lines, Emmie."
-EMMA: "And you always pretended not to notice."
+REF: CHAR_01_LILY, CHAR_04_ROSE
+PROMPT: Cinematic 16:9, photorealistic, Rose reads message. ROSE: "Truth travels." LILY: "Even from her." Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
 
 CLIP_112
-Visual: Cinematic kitchen shot, Robert fixing a dripping faucet while Emma hands him tools, an easy father-daughter rhythm returning. No subtitles, no on-screen text, no watermark, no readable signs or documents.
-REF_IMAGES: EMMA, ROBERT
-Dialogue:
-EMMA: "I used to imagine you fixing things around this house."
-ROBERT: "I'm here now. One faucet, one day at a time."
+REF: CHAR_01_LILY
+PROMPT: Cinematic 16:9, photorealistic, Lawyer call. LAWYER: "Divorce is filed. Noah cannot touch the money." LILY: "I am free. Please subscribe for my next chapter." Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
 
 CLIP_113
-Visual: Cinematic quiet shot on the porch steps at dusk, Emma and Robert sitting side by side with tea, grief softening into understanding. No subtitles, no on-screen text, no watermark, no readable signs or documents.
-REF_IMAGES: EMMA, ROBERT
-Dialogue:
-EMMA: "I still miss Mom, even after the lie she told me."
-ROBERT: "You can love her and be angry. Both can be true."
+REF: CHAR_01_LILY, CHAR_04_ROSE
+PROMPT: Cinematic 16:9, photorealistic, Lily cries happy. ROSE: "Free looks good on you." LILY: "It feels quiet." Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
 
 CLIP_114
-Visual: Cinematic close shot indoors, Robert handing Emma a second bundle of old returned letters tied with string, Emma receiving them with both hands. No subtitles, no on-screen text, no watermark, no readable signs or documents.
-REF_IMAGES: EMMA, ROBERT
-Dialogue:
-ROBERT: "Every letter your mother sent back. They're yours now."
-EMMA: "All those birthdays, and you never forgot me."
+REF: CHAR_01_LILY, CHAR_04_ROSE
+PROMPT: Cinematic 16:9, photorealistic, Sunset cottage porch. LILY: "Last year ended with a kiss." ROSE: "This year begins with truth." Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
 
 CLIP_115
-Visual: Cinematic close-up of Emma reading a letter by lamplight, tears of joy on her cheeks, Robert watching from the doorway with a tender smile. No subtitles, no on-screen text, no watermark, no readable signs or documents.
-REF_IMAGES: EMMA, ROBERT
-Dialogue:
-EMMA: "You signed every one the same way. Love, Dad."
-ROBERT: "Because that's what I was, even from far away."
+REF: CHAR_01_LILY, CHAR_04_ROSE
+PROMPT: Cinematic 16:9, photorealistic, Rose holds Lily hand. ROSE: "You are my daughter, not his victim." LILY: "I know now." Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
 
 CLIP_116
-Visual: Cinematic medium shot of Emma taking the old wedding photo from the living room mantel and placing it face-down in a drawer, standing taller afterward. No subtitles, no on-screen text, no watermark, no readable signs or documents.
-REF_IMAGES: EMMA
-Dialogue:
-EMMA: "That chapter is closed, Ryan. You don't live here anymore."
-EMMA: "This house is mine, and so is my future."
+REF: CHAR_01_LILY, CHAR_04_ROSE
+PROMPT: Cinematic 16:9, photorealistic, Lily places ring in box. LILY: "Goodbye, Noah." ROSE: "Hello, Lily." Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
 
 CLIP_117
-Visual: Cinematic sunny garden shot, Emma planting flowers by the front path, Robert carrying a watering can toward her. No subtitles, no on-screen text, no watermark, no readable signs or documents.
-REF_IMAGES: EMMA, ROBERT
-Dialogue:
-ROBERT: "The garden looks alive again. So do you."
-EMMA: "I woke up from that coma to a nightmare. I'm choosing the dream now."
+REF: CHAR_01_LILY, CHAR_04_ROSE
+PROMPT: Cinematic 16:9, photorealistic, Fireworks distant memory. LILY: "At 12:01, my life returned." ROSE: "Mothers keep receipts." Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
 
 CLIP_118
-Visual: Cinematic close two-shot in the garden, Emma turning to Robert, emotion catching in her throat, Robert holding his breath. No subtitles, no on-screen text, no watermark, no readable signs or documents.
-REF_IMAGES: EMMA, ROBERT
-Dialogue:
-EMMA: "I can't get the lost years back, Dad. But I want the years ahead."
-ROBERT: "Then we'll make every one count, Emmie."
+REF: CHAR_01_LILY, CHAR_04_ROSE
+PROMPT: Cinematic 16:9, photorealistic, Mother daughter hug. LILY: "Thank you for recording him." ROSE: "Thank you for believing me." Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
 
 CLIP_119
-Visual: Cinematic warm evening shot of Emma and Robert sharing dinner at the kitchen table, the house glowing with lamplight, both smiling through happy tears. No subtitles, no on-screen text, no watermark, no readable signs or documents.
-REF_IMAGES: EMMA, ROBERT
-Dialogue:
-ROBERT: "To home, Emma. The one nobody could ever truly take from you."
-EMMA: "To home, Dad. And to the father who knocked on my door."
+REF: CHAR_01_LILY, CHAR_04_ROSE
+PROMPT: Cinematic 16:9, photorealistic, Cottage door closes warm light. LILY: "Happy New Year, Mom." ROSE: "Happy new life, Lily." Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
 
 CLIP_120
-Visual: Cinematic final wide shot at golden hour, Emma and Robert standing together on the porch of her house, Emma looking toward camera with peaceful strength, Robert's hand resting gently on her shoulder. No subtitles, no on-screen text, no watermark, no readable signs or documents.
-REF_IMAGES: EMMA, ROBERT
-Dialogue:
-ROBERT: "You survived the worst, Emma. Now you get to live."
-EMMA: "If my story stayed with you, please subscribe. More are coming."
+REF: CHAR_01_LILY, CHAR_04_ROSE
+PROMPT: Cinematic 16:9, photorealistic, Lily and Rose smile. LILY: "This is my true beginning." ROSE: "And never ignore a mother's warning." Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
