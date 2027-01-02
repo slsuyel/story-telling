@@ -123,7 +123,7 @@ REF: CHAR_01_LILY
 PROMPT: Cinematic 16:9, photorealistic, Lawyer office Jan 2. LAWYER: "We file first." LILY: "I want my name back." Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
 
 CLIP_092
-REF: CHAR_04_ROSE
+REF: CHAR_01_LILY, CHAR_04_ROSE
 PROMPT: Cinematic 16:9, photorealistic, Rose beside Lily. ROSE: "And her savings protected." LAWYER: "Already done." Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
 
 CLIP_093
@@ -179,7 +179,7 @@ REF: CHAR_01_LILY, CHAR_02_NOAH
 PROMPT: Cinematic 16:9, photorealistic, Lily closes gate. LILY: "January first was my answer." NOAH: "Do not end us." Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
 
 CLIP_106
-REF: CHAR_01_LILY, CHAR_04_ROSE
+REF: CHAR_01_LILY, CHAR_02_NOAH, CHAR_04_ROSE
 PROMPT: Cinematic 16:9, photorealistic, Noah walks away. ROSE: "He ended it. You survived it." LILY: "I am still standing." Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
 
 CLIP_107

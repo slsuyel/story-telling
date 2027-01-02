@@ -67,7 +67,7 @@ REF: CHAR_02_NOAH, CHAR_04_ROSE
 PROMPT: Cinematic 16:9, photorealistic, Rose holds phone. ROSE: "I know enough." NOAH: "Put that phone away." Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
 
 CLIP_018
-REF: CHAR_01_LILY, CHAR_03_CHLOE
+REF: CHAR_01_LILY, CHAR_02_NOAH, CHAR_03_CHLOE
 PROMPT: Cinematic 16:9, photorealistic, Chloe takes Noah's arm. CHLOE: "Dance with me before midnight." LILY: "Take your hand off my husband." Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
 
 CLIP_019
@@ -119,7 +119,7 @@ REF: CHAR_01_LILY, CHAR_04_ROSE
 PROMPT: Cinematic 16:9, photorealistic, Countdown begins guests. ROSE: "Watch the clock, Lily." LILY: "I cannot watch this." Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
 
 CLIP_031
-REF: CHAR_01_LILY, CHAR_03_CHLOE
+REF: CHAR_01_LILY, CHAR_02_NOAH, CHAR_03_CHLOE
 PROMPT: Cinematic 16:9, photorealistic, Clock 11:59, Noah kisses Chloe. LILY: "Noah!" CHLOE: "Happy New Year." Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
 
 CLIP_032
@@ -127,7 +127,7 @@ REF: CHAR_01_LILY, CHAR_04_ROSE
 PROMPT: Cinematic 16:9, photorealistic, Guests gasp, Lily drops glass. ROSE: "Lily, breathe. Please subscribe and stay for 12:01." LILY: "He kissed her in front of me." Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
 
 CLIP_033
-REF: CHAR_01_LILY, CHAR_02_NOAH
+REF: CHAR_01_LILY, CHAR_02_NOAH, CHAR_03_CHLOE
 PROMPT: Cinematic 16:9, photorealistic, Noah holds Chloe. NOAH: "Now everyone knows." LILY: "You wanted to humiliate me." Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
 
 CLIP_034
@@ -199,7 +199,7 @@ REF: CHAR_01_LILY, CHAR_02_NOAH
 PROMPT: Cinematic 16:9, photorealistic, Lily faces Noah. LILY: "When did you stop loving me?" NOAH: "Lily, not here." Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
 
 CLIP_051
-REF: CHAR_01_LILY, CHAR_02_NOAH, CHAR_03_CHLOE
+REF: CHAR_01_LILY, CHAR_03_CHLOE
 PROMPT: Cinematic 16:9, photorealistic, Chloe tears. CHLOE: "You said she was cold and rich." LILY: "I worked ten years for that money." Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
 
 CLIP_052
