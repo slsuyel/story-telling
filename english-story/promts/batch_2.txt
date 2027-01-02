@@ -68,7 +68,7 @@ PROMPT: Cinematic 16:9, photorealistic, Chloe leaves. CHLOE: "I will testify." L
 
 CLIP_078
 REF: CHAR_01_LILY, CHAR_04_ROSE
-PROMPT: Cinematic 16:9, photorealistic, Lily picks ring. LILY: "What do I do with this?" ROSE: "Sell it. Start your house fund again." Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
+PROMPT: Cinematic 16:9, photorealistic, Lily picks ring. LILY: "What do I do with this?" ROSE: "Put it away. Start your new life." Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
 
 CLIP_079
 REF: CHAR_01_LILY, CHAR_04_ROSE
@@ -140,7 +140,7 @@ PROMPT: Cinematic 16:9, photorealistic, Lily hangs up. ROSE: "Good." LILY: "My h
 
 CLIP_096
 REF: CHAR_01_LILY
-PROMPT: Cinematic 16:9, photorealistic, Bank office. BANKER: "Your account is only in your name now." LILY: "One hundred eighty thousand, safe." Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
+PROMPT: Cinematic 16:9, photorealistic, Bank office. BANKER: "Your savings are in a solo account now." LILY: "One hundred eighty thousand, safe." Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
 
 CLIP_097
 REF: CHAR_01_LILY, CHAR_04_ROSE
@@ -204,7 +204,7 @@ PROMPT: Cinematic 16:9, photorealistic, Rose reads message. ROSE: "Truth travels
 
 CLIP_112
 REF: CHAR_01_LILY
-PROMPT: Cinematic 16:9, photorealistic, Lawyer call. LAWYER: "Divorce is filed. Noah cannot touch the money." LILY: "I am free. Please subscribe for my next chapter." Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
+PROMPT: Cinematic 16:9, photorealistic, Lawyer call. LAWYER: "Divorce papers are served. Noah cannot touch the money." LILY: "I am free. Please subscribe for my next chapter." Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
 
 CLIP_113
 REF: CHAR_01_LILY, CHAR_04_ROSE

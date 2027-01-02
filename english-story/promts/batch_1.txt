@@ -55,7 +55,7 @@ REF: CHAR_02_NOAH, CHAR_03_CHLOE
 PROMPT: Cinematic 16:9, photorealistic, Flashback Noah phone in garage. NOAH: "After midnight, the money moves to me." CHLOE (phone): "And Lily?" Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
 
 CLIP_015
-REF: CHAR_02_NOAH, CHAR_03_CHLOE
+REF: CHAR_02_NOAH, CHAR_03_CHLOE, CHAR_04_ROSE
 PROMPT: Cinematic 16:9, photorealistic, Rose hidden behind door records. NOAH: "Lily gets the divorce papers January first." CHLOE (phone): "Then we leave together." Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
 
 CLIP_016
@@ -199,7 +199,7 @@ REF: CHAR_01_LILY, CHAR_02_NOAH
 PROMPT: Cinematic 16:9, photorealistic, Lily faces Noah. LILY: "When did you stop loving me?" NOAH: "Lily, not here." Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
 
 CLIP_051
-REF: CHAR_01_LILY, CHAR_03_CHLOE
+REF: CHAR_01_LILY, CHAR_02_NOAH, CHAR_03_CHLOE
 PROMPT: Cinematic 16:9, photorealistic, Chloe tears. CHLOE: "You said she was cold and rich." LILY: "I worked ten years for that money." Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
 
 CLIP_052
@@ -232,7 +232,7 @@ PROMPT: Cinematic 16:9, photorealistic, Lily removes ring. LILY: "Happy New Year
 
 CLIP_059
 REF: CHAR_01_LILY, CHAR_04_ROSE
-PROMPT: Cinematic 16:9, photorealistic, Ring on table. LILY: "You removed it at 11:59." ROSE: "And truth returned at 12:01." Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
+PROMPT: Cinematic 16:9, photorealistic, Ring on table. LILY: "You broke this vow at 11:59." ROSE: "And truth returned at 12:01." Correct speaker for each dialogue line, natural lip sync, emotional acting, no subtitles, no on-screen text, no watermark, no music.
 
 CLIP_060
 REF: CHAR_01_LILY, CHAR_02_NOAH
